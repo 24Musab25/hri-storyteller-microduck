@@ -5,6 +5,16 @@ hatırlamasını etkiliyor mu?
 
 Bu repoda şu an **kamera / dikkat ölçümü** ve **dikkat analizi** var.
 
+> ### 📌 Ebrar ve Zümral: kamera testini yapıp sonucu Musab'a atın
+>
+> 1. Aşağıdaki kurulumu yapın.
+> 2. Testi çalıştırın (~1,5 dk): `python -m perception.validate --person ebrar` (ya da `zumral`)
+> 3. `data/validation_..._*.csv` dosyasını **Musab'a mesajla atın**. Git'e eklemeyin.
+>
+> Testte: ekrandaki yazıyı takip edin, ~60 cm uzakta oturun, telefonu kucağınızda
+> tutun. "Baş sabit" adımlarında yalnızca gözünüzü oynatın. Gözlük takıyorsanız
+> takılı kalsın.
+
 ## Kurulum (bir kez)
 
 ```bash
