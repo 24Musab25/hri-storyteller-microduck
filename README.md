@@ -1,42 +1,51 @@
-# hri-storyteller-microduck
+# Storytelling Microduck
 
-AID 466 Human-Robot Interaction term project: effects of robot gestures on
-listener attention and recall.
+AID 466 dönem projesi: robotun jestleri dinleyicinin dikkatini ve hikâyeyi
+hatırlamasını etkiliyor mu?
 
-## Kurulum (Linux)
+Bu repoda şu an **kamera / dikkat ölçümü** ve **dikkat analizi** var.
+
+## Kurulum (bir kez)
 
 ```bash
 git clone https://github.com/24Musab25/hri-storyteller-microduck.git
 cd hri-storyteller-microduck
 ./setup.sh
-source .venv/bin/activate
 ```
 
-## Kamera / dikkat kaydı
+Her yeni terminalde önce: `source .venv/bin/activate`
 
-Kurulum kontrolü (görüntüyü gösterir, deneyde kullanmayın):
+## Komutlar
 
-```bash
-python -m perception.logger --participant TEST --preview
-```
-
-Deneyde, her katılımcı için bir kez:
-
-```bash
-python -m perception.logger --participant P01
-```
-
-Görüntü kaydedilmez. Sayısal veriler `data/` klasörüne yazılır; bu klasör git'e
-girmez, üniversite sürücüsüne yedekleyin.
-
-## Arayüzün göndermesi gereken olaylar
-
-`POST http://127.0.0.1:8765/event` (JSON):
-
-| event | ne zaman |
+| Komut | Ne yapar |
 |---|---|
-| `calibration_start` / `calibration_end` | hikâyesiz kalibrasyon videosunun başı / sonu |
-| `playback_start` / `playback_end` | hikâye videosunun başı / sonu |
+| `python -m perception.validate --person ADIN` | Kamera doğru ölçüyor mu testi (~1,5 dk). Ekrandaki yazıyı takip et, telefonu kucağında tut. |
+| `python -m perception.logger --participant TEST --preview` | Kamerayı görüntülü dener. Çıkış: `q`. |
+| `python -m perception.logger --participant P01` | **Deneyde:** katılımcının bakışını kaydeder. Katılımcı başına bir kez. Çıkış: `Ctrl+C`. |
+| `python -m analysis.attention` | Deney bitince grafik ve testleri `results/` içine çıkarır. |
+| `python -m analysis.fake_data` | Analizi denemek için sahte veri üretir. |
+| `python -m pytest` | Kod bozulmuş mu kontrol eder. |
+
+Sahte veriyle analiz denemesi:
+
+```bash
+python -m analysis.fake_data
+python -m analysis.attention --data data/fake --timelines data/fake --out results/fake
+```
+
+Denemelerde `P01` gibi gerçek kod kullanma; aynı koddan iki dosya olursa analiz durur.
+
+## Veri
+
+- Görüntü kaydedilmez, yalnızca sayılar `data/` içine CSV olarak yazılır.
+- `data/` git'e gitmez. Deney verisini üniversite sürücüsüne yedekle.
+
+"Ekrana bakıyor" = baş ekrana dönük, gözler açık ve yana/aşağı kaymamış. Eşikler
+`perception/config.json` içinde; **deney başladıktan sonra değiştirilmez.**
+
+## Katılımcı ekranını yapan için
+
+Ekran, kamera programına videonun ne zaman başladığını haber vermeli:
 
 ```js
 const send = (body) => fetch("http://127.0.0.1:8765/event", {
@@ -44,51 +53,36 @@ const send = (body) => fetch("http://127.0.0.1:8765/event", {
   headers: {"Content-Type": "application/json"},
   body: JSON.stringify(body),
 });
-video.addEventListener("playing", () =>
-  send({event: "playback_start", session: 1, story: "A", condition: "gesture"}), {once: true});
-video.addEventListener("ended", () =>
-  send({event: "playback_end", session: 1, story: "A", condition: "gesture"}));
+
+const info = {session: 1, story: "A", condition: "gesture"}; // veya "static"
+video.addEventListener("playing", () => send({event: "playback_start", ...info}), {once: true});
+video.addEventListener("ended", () => send({event: "playback_end", ...info}));
 ```
 
-`GET /status` yüzün görülüp görülmediğini ve kalibrasyonun tutup tutmadığını döner.
+Hikâyesiz kalibrasyon videosunun başında `calibration_start`, sonunda
+`calibration_end` gönder. `http://127.0.0.1:8765/status` içinde
+`"calibrated": true` görünmüyorsa kalibrasyonu tekrarla.
 
-## Dedektör doğrulaması
+## Jestleri hazırlayan için
+
+Analiz, jest anlarını `stimuli/timeline_A.json` ve `timeline_B.json`
+dosyalarından okur:
+
+```json
+[{"timestamp_sec": 12.4, "narration": "...", "duck_action": "nod", "quiz_tag": "q1"}]
+```
+
+`duck_action` dolu olan her satır jest sayılır; jest yoksa `""` yaz.
+
+## Git
+
+Herkes `main`'e, kendi klasörünü gönderir:
 
 ```bash
-python -m perception.validate --person ekip1
+git pull --rebase
+git add KLASORUN
+git commit -m "ne yaptın"
+git push
 ```
 
-"Ekrana bakıyor" = yüz görünüyor, baş ekrana dönük, gözler açık ve yana/aşağı
-kaymamış (`screen_facing`). Yalnız baş yönüne göre olan sonuç ayrıca
-`screen_facing_head` sütununa yazılır. CSV ham kare değerlerini tutar; 0,4 sn'den
-kısa, yalnız gözden kaynaklanan kesintiler (göz kırpma) analiz sırasında
-"bakıyor" sayılır. Başı dönük ama gözü ekranda olan kişi
-"bakmıyor" sayılır (bilinen sınırlılık).
-
-Ekip üyeleri yapar. Eşikler `perception/config.json` içindedir; doğrulamadan
-sonra sabitlenir ve **deney başladıktan sonra değiştirilmez**.
-
-## Testler
-
-```bash
-python -m pytest
-```
-
-## Dikkat analizi ve grafikler
-
-Gerçek veriyle (`data/` içinde katılımcı başına bir `P01_*.csv`, `stimuli/`
-içinde `timeline_A.json` ve `timeline_B.json`):
-
-```bash
-python -m analysis.attention
-```
-
-Sahte veriyle deneme:
-
-```bash
-python -m analysis.fake_data
-python -m analysis.attention --data data/fake --timelines data/fake --out results/fake
-```
-
-Çıktılar `results/` altında: `timeseries.png`, `conditions.png`, `sessions.csv`,
-`tests.csv`. Zaman çizelgesinde `duck_action` alanı dolu her kayıt jest sayılır.
+`git add .` ve `git push --force` kullanma.
