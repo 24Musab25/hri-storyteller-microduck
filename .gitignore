@@ -1,0 +1,14 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Participant data: never commit (kept on the university drive)
+data/
+
+# Editor
+.vscode/
+
+# Analysis outputs (derived from participant data)
+results/

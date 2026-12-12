@@ -1,0 +1,8 @@
+{
+  "lookaway_min_s": 1.5,
+  "window_before_s": 1.0,
+  "window_after_s": 3.0,
+  "min_face_share": 0.8,
+  "bin_s": 1.0,
+  "smooth_bins": 5
+}

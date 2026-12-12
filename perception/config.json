@@ -1,0 +1,9 @@
+{
+  "yaw_threshold_deg": 15.0,
+  "pitch_up_threshold_deg": 15.0,
+  "pitch_down_threshold_deg": 10.0,
+  "gaze_x_threshold": 0.45,
+  "gaze_y_threshold": 0.38,
+  "eye_closure_threshold": 0.65,
+  "blink_max_s": 0.4
+}
