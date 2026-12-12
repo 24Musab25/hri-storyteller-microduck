@@ -14,6 +14,7 @@ Bu repoda şu an **kamera / dikkat ölçümü** ve **dikkat analizi** var.
 > Testte: ekrandaki yazıyı takip edin, ~60 cm uzakta oturun, telefonu kucağınızda
 > tutun. "Baş sabit" adımlarında yalnızca gözünüzü oynatın. Gözlük takıyorsanız
 > takılı kalsın.
+> Ek olarak ebrar dikkat dağıldığında kullanıcıyı uyaracak microduck hareketi videosunu da oluşturunca Musab'a salla.
 
 ## Kurulum (bir kez)
 
