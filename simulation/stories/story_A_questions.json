@@ -1,124 +1,124 @@
 {
- "_info": "Soru kaynagi. anchor: cevabin gectigi ifade (metinde birebir). tip: amaclanan tur (hareket / hareketsiz). make_questions.py zamani ve gercek turu kelime zamanlarindan hesaplar.",
+ "_info": "Soru kaynagi (v2). anchor: cevabin gectigi ifade (metinde birebir). tip: amaclanan tur (hareket / hareketsiz). make_questions.py zamani ve gercek turu kelime zamanlarindan hesaplar. Cevaplar sahnede GORUNMEZ (sayilar, isimler, tatlar, gunler).",
  "questions": [
   {
-   "q": "Pıtır etrafına bakındığında solunda ne vardı?",
+   "q": "Tosbağa Teyze'ye göre dün gece kaç kurbağa şarkı söylemişti?",
    "options": [
-    "Yaşlı bir söğüt",
-    "Uzun sazlar",
-    "Bir değirmen",
-    "Bir kestane ağacı"
-   ],
-   "answer": 0,
-   "anchor": "yaşlı bir söğüt",
-   "tip": "hareket"
-  },
-  {
-   "q": "Pıtır'ın öne eğilerek selamladığı kurbağanın adı neydi?",
-   "options": [
-    "Yeşil Pati",
-    "Kara Bıyık",
-    "Koca Göz",
-    "Bay Vırak"
+    "Bir",
+    "İki",
+    "Üç",
+    "Beş"
    ],
    "answer": 1,
-   "anchor": "Kara Bıyık adlı",
+   "anchor": "iki kurbağanın",
+   "tip": "hareketsiz"
+  },
+  {
+   "q": "Pıtır etrafına bakındığında kaç sincap gördü?",
+   "options": [
+    "Dört",
+    "Beş",
+    "Altı",
+    "Sekiz"
+   ],
+   "answer": 2,
+   "anchor": "altı sincap",
    "tip": "hareket"
   },
   {
-   "q": "Pıtır yere baktığında çamurda nasıl izler gördü?",
+   "q": "Pıtır'ın çamurda gördüğü izler kaç parmaklıydı?",
    "options": [
-    "İki parmaklı",
-    "Dört parmaklı",
-    "Üç parmaklı",
-    "Beş parmaklı"
+    "Üç",
+    "İki",
+    "Dört",
+    "Beş"
    ],
-   "answer": 2,
+   "answer": 0,
    "anchor": "üç parmaklı",
    "tip": "hareket"
   },
   {
-   "q": "Pıtır gümüş zili ağacın neresinde gördü?",
+   "q": "Bulut, Pıtır'a ne getirmişti?",
    "options": [
-    "Bir kovukta",
-    "Kökünün dibinde",
-    "Bir kuş yuvasında",
-    "En yüksek dalda"
+    "Kırmızı bir yaprak",
+    "Beyaz bir taş",
+    "Mavi bir kurdele",
+    "Sarı bir tüy"
    ],
    "answer": 3,
-   "anchor": "en yüksek dalda",
+   "anchor": "sarı bir tüy",
    "tip": "hareket"
   },
   {
-   "q": "Pıtır, Şakir'e hangi şarkıyı söyledi?",
+   "q": "Bulut'un kaç kardeşi vardı?",
    "options": [
-    "Yağmur şarkısını",
-    "Rüzgâr şarkısını",
-    "Güneş şarkısını",
-    "Bir ninniyi"
-   ],
-   "answer": 0,
-   "anchor": "yağmur şarkısını",
-   "tip": "hareket"
-  },
-  {
-   "q": "Pıtır'ın tüyleri ne renkti?",
-   "options": [
-    "Kahverengi",
-    "Limon sarısı",
-    "Beyaz",
-    "Turuncu"
-   ],
-   "answer": 1,
-   "anchor": "limon sarısıydı",
-   "tip": "hareketsiz"
-  },
-  {
-   "q": "Pıtır zilin kaybolduğunu hangi gün fark etti?",
-   "options": [
-    "Cuma",
-    "Pazar",
-    "Pazartesi",
-    "Salı"
-   ],
-   "answer": 2,
-   "anchor": "pazartesi",
-   "tip": "hareketsiz"
-  },
-  {
-   "q": "Yaşlı kurbağa kaç kış görmüştü?",
-   "options": [
-    "Doksan dokuz",
-    "Yüz",
-    "İki yüz",
-    "Yüz yirmi"
-   ],
-   "answer": 3,
-   "anchor": "yüz yirmi kış",
-   "tip": "hareketsiz"
-  },
-  {
-   "q": "Tavşan Pamuk'un kaç kardeşi vardı?",
-   "options": [
+    "İki",
     "Dört",
     "Üç",
-    "İki",
-    "Beş"
+    "Altı"
    ],
-   "answer": 0,
-   "anchor": "dört kardeşi",
+   "answer": 1,
+   "anchor": "dört kardeşiyle",
    "tip": "hareketsiz"
   },
   {
-   "q": "Şarkıyı dinlemeye kaç sincap geldi?",
+   "q": "Zilin sesi Bulut'a hangi şarkıyı hatırlatıyordu?",
    "options": [
-    "Altı",
+    "Rüzgâr şarkısını",
+    "Ninni şarkısını",
+    "Yağmur şarkısını",
+    "Kar şarkısını"
+   ],
+   "answer": 2,
+   "anchor": "yağmur şarkısına",
+   "tip": "hareketsiz"
+  },
+  {
+   "q": "Pıtır piknikte ne yedi?",
+   "options": [
+    "Ballı çörek",
+    "Peynirli poğaça",
+    "Elmalı turta",
+    "Fındıklı bisküvi"
+   ],
+   "answer": 0,
+   "anchor": "ballı çöreğini",
+   "tip": "hareket"
+  },
+  {
+   "q": "Bulut pikniğe ne getirmişti?",
+   "options": [
+    "Çikolatalı kek",
+    "Havuçlu kek",
+    "Limonlu kek",
+    "Üzümlü kek"
+   ],
+   "answer": 3,
+   "anchor": "üzümlü kek",
+   "tip": "hareketsiz"
+  },
+  {
+   "q": "Güneş batarken gökyüzünde kaç yaban kazı vardı?",
+   "options": [
     "Yedi",
-    "Beş",
-    "Sekiz"
+    "Dokuz",
+    "On iki",
+    "Beş"
    ],
    "answer": 1,
-   "anchor": "yedi sincap",
+   "anchor": "dokuz yaban kazı",
+   "tip": "hareket"
+  },
+  {
+   "q": "İki arkadaş bir sonraki pikniği hangi gün yapacaktı?",
+   "options": [
+    "Cumartesi",
+    "Çarşamba",
+    "Pazartesi",
+    "Perşembe"
+   ],
+   "answer": 2,
+   "anchor": "pazartesi günü",
    "tip": "hareketsiz"
   }
  ]

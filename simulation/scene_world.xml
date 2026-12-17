@@ -1,0 +1,205 @@
+<mujoco model="story_world">
+    <!-- Story world WITHOUT robots: world.py attaches the robots (Pıtır + friend)
+         from src/mjlab_microduck/robot/microduck/robot_allcollisions.xml.
+         Three sets, each with its own fixed camera and key light; the story cuts
+         between them. Robots face +x in every set; cameras sit on the +x side.
+           S1 yuva   (0,   0)  lake shore, nest, reeds, willow     - morning
+           S2 yol    (0,  10)  big tree with the hanging object, mill - noon
+           S3 piknik (0, -10)  picnic blanket at the lake          - sunset
+         All decor is visual only (contype/conaffinity 0). Animated decor (clouds,
+         mill blades, the story object) are mocap bodies driven by world.py. -->
+    <compiler angle="radian" />
+    <option timestep="0.005" />
+    <!-- fixed scale: znear/zfar/haze/shadows are relative to the model extent, and the
+         far clouds would otherwise make it ~50 m -> near plane 0.5 m clips the robots -->
+    <statistic extent="2" center="0 0 0.2" />
+
+    <visual>
+        <headlight diffuse="0.35 0.33 0.30" ambient="0.42 0.40 0.36" specular="0 0 0" />
+        <rgba haze="0.98 0.93 0.82 1" />
+        <map haze="0.35" znear="0.01" zfar="60" shadowclip="1.5" />
+        <quality shadowsize="4096" offsamples="8" />
+        <global offwidth="1280" offheight="720" fovy="45" />
+    </visual>
+
+    <default>
+        <default class="decor">
+            <geom contype="0" conaffinity="0" group="1" />
+        </default>
+    </default>
+
+    <asset>
+        <texture type="skybox" builtin="gradient" rgb1="0.60 0.78 0.93" rgb2="1.0 0.94 0.82"
+            width="256" height="1536" />
+        <texture type="2d" name="grass" builtin="flat" mark="random" random="0.03"
+            rgb1="0.62 0.77 0.47" markrgb="0.58 0.72 0.43" width="512" height="512" />
+        <material name="grass" texture="grass" texuniform="true" texrepeat="12 12"
+            reflectance="0" specular="0" shininess="0" />
+        <texture type="2d" name="blanket" builtin="checker" rgb1="0.86 0.22 0.20" rgb2="0.98 0.95 0.90"
+            width="256" height="256" />
+        <material name="blanket" texture="blanket" texrepeat="4 4" specular="0" />
+        <material name="water" rgba="0.45 0.68 0.86 1" specular="0.3" shininess="0.6" emission="0.08" />
+        <material name="sand" rgba="0.90 0.84 0.66 1" specular="0" />
+        <material name="path" rgba="0.82 0.74 0.56 1" specular="0" />
+        <material name="bark" rgba="0.62 0.48 0.36 1" specular="0" emission="0.1" />
+        <material name="leaf" rgba="0.58 0.76 0.50 1" specular="0" emission="0.15" />
+        <material name="leaf2" rgba="0.64 0.80 0.54 1" specular="0" emission="0.15" />
+        <material name="willow" rgba="0.66 0.80 0.48 1" specular="0" emission="0.15" />
+        <material name="reed" rgba="0.50 0.66 0.36 1" specular="0" />
+        <material name="reedtop" rgba="0.55 0.40 0.26 1" specular="0" />
+        <material name="nest" rgba="0.66 0.52 0.34 1" specular="0" />
+        <material name="hill" rgba="0.66 0.79 0.56 1" specular="0" emission="0.1" />
+        <material name="stone" rgba="0.72 0.71 0.68 1" specular="0" />
+        <material name="wall" rgba="0.93 0.88 0.80 1" specular="0" />
+        <material name="roof" rgba="0.70 0.36 0.28 1" specular="0" />
+        <material name="blade" rgba="0.92 0.90 0.86 1" specular="0" />
+        <material name="cloud" rgba="1 1 1 1" specular="0" emission="0.6" />
+        <material name="mushroom" rgba="0.85 0.30 0.25 1" specular="0" />
+        <material name="stem" rgba="0.95 0.92 0.85 1" specular="0" />
+        <material name="basket" rgba="0.70 0.50 0.28 1" specular="0" />
+        <material name="apple" rgba="0.85 0.16 0.14 1" specular="0.3" />
+        <material name="cookie" rgba="0.86 0.66 0.38 1" specular="0" />
+        <material name="cup" rgba="0.96 0.96 0.98 1" specular="0.2" />
+        <material name="silver" rgba="0.82 0.84 0.88 1" specular="0.9" shininess="0.9" reflectance="0.2" />
+        <material name="copper" rgba="0.80 0.47 0.25 1" specular="0.8" shininess="0.8" />
+        <material name="glow" rgba="1.0 0.85 0.45 1" emission="0.9" />
+        <material name="string" rgba="0.35 0.30 0.25 1" />
+    </asset>
+
+    <worldbody>
+        <geom name="floor" type="plane" size="0 0 0.05" material="grass" />
+
+        <!-- ============ lights: one shadow-casting key light per set (world.py
+             activates only the current set's) + shared soft fill ============ -->
+        <light name="key_S1" pos="1.2 -1.1 1.9" dir="-0.45 0.42 -0.79" cutoff="28" exponent="1"
+            diffuse="0.55 0.50 0.42" specular="0 0 0" castshadow="true" bulbradius="0.25" />
+        <light name="key_S2" pos="1.3 8.9 2.0" dir="-0.48 0.42 -0.77" cutoff="32" exponent="1"
+            diffuse="0.60 0.58 0.54" specular="0 0 0" castshadow="true" bulbradius="0.25" />
+        <light name="key_S3" pos="1.2 -11.1 1.6" dir="-0.50 0.45 -0.74" cutoff="30" exponent="1"
+            diffuse="0.70 0.48 0.30" specular="0 0 0" castshadow="true" bulbradius="0.25" />
+        <light name="fill" pos="0 0 4" dir="0 0 -1" directional="true"
+            diffuse="0.22 0.22 0.24" specular="0 0 0" castshadow="false" />
+
+        <!-- ============ cameras (static targets -> fixed cameras) ============ -->
+        <body name="tgt_S1" pos="-0.10 0.02 0.13" />
+        <camera name="cam_S1" mode="targetbody" target="tgt_S1" pos="0.56 -0.24 0.20" fovy="45" />
+        <body name="tgt_S2" pos="-0.08 10.17 0.20" />
+        <camera name="cam_S2" mode="targetbody" target="tgt_S2" pos="0.64 9.86 0.22" fovy="45" />
+        <body name="tgt_S3" pos="0.04 -9.84 0.12" />
+        <camera name="cam_S3" mode="targetbody" target="tgt_S3" pos="0.64 -10.12 0.20" fovy="45" />
+        <!-- close single-robot camera for the attention clips (same framing as v1) -->
+        <body name="tgt_close" pos="0 0 0.125" />
+        <camera name="cam_close" mode="targetbody" target="tgt_close" pos="0.50 -0.18 0.175" fovy="40" />
+
+        <!-- ============ the lake (long, visible from S1 and S3) ============ -->
+        <geom class="decor" name="shore" type="ellipsoid" size="1.85 9.3 0.001" pos="-3.0 -5.0 0.0008" material="sand" />
+        <geom class="decor" name="lake" type="ellipsoid" size="1.65 9.0 0.001" pos="-3.0 -5.0 0.0018" material="water" />
+
+        <!-- distant hills around everything -->
+        <geom class="decor" name="hill1" type="ellipsoid" size="5 9 1.0" pos="-12 0 -0.3" material="hill" />
+        <geom class="decor" name="hill2" type="ellipsoid" size="5 8 0.8" pos="-11 -13 -0.3" material="hill" />
+        <geom class="decor" name="hill3" type="ellipsoid" size="5 8 0.9" pos="-11 13 -0.3" material="hill" />
+
+        <!-- ============ S1: yuva (lake shore) ============ -->
+        <!-- nest: a ring of short twigs behind the robot's left -->
+        <body name="nest" pos="-0.30 0.28 0.012">
+            <geom class="decor" type="capsule" size="0.012 0.045" pos="0.085 0 0" euler="1.5708 0 0" material="nest" />
+            <geom class="decor" type="capsule" size="0.012 0.045" pos="-0.085 0 0" euler="1.5708 0 0" material="nest" />
+            <geom class="decor" type="capsule" size="0.012 0.045" pos="0 0.085 0" euler="0 1.5708 0" material="nest" />
+            <geom class="decor" type="capsule" size="0.012 0.045" pos="0 -0.085 0" euler="0 1.5708 0" material="nest" />
+            <geom class="decor" type="capsule" size="0.011 0.04" pos="0.06 0.06 0.012" euler="1.5708 0 0.785" material="nest" />
+            <geom class="decor" type="capsule" size="0.011 0.04" pos="-0.06 -0.06 0.012" euler="1.5708 0 0.785" material="nest" />
+            <geom class="decor" type="capsule" size="0.011 0.04" pos="0.06 -0.06 0.012" euler="1.5708 0 -0.785" material="nest" />
+            <geom class="decor" type="capsule" size="0.011 0.04" pos="-0.06 0.06 0.012" euler="1.5708 0 -0.785" material="nest" />
+            <geom class="decor" type="ellipsoid" size="0.07 0.07 0.006" pos="0 0 -0.008" material="nest" />
+        </body>
+        <!-- reeds at the water's edge -->
+        <geom class="decor" type="cylinder" size="0.006 0.22" pos="-1.25 0.85 0.22" material="reed" />
+        <geom class="decor" type="cylinder" size="0.006 0.26" pos="-1.30 0.95 0.26" material="reed" />
+        <geom class="decor" type="cylinder" size="0.006 0.19" pos="-1.20 1.02 0.19" material="reed" />
+        <geom class="decor" type="capsule" size="0.014 0.04" pos="-1.30 0.95 0.53" material="reedtop" />
+        <geom class="decor" type="capsule" size="0.014 0.04" pos="-1.25 0.85 0.45" material="reedtop" />
+        <geom class="decor" type="cylinder" size="0.006 0.24" pos="-1.35 -1.55 0.24" material="reed" />
+        <geom class="decor" type="cylinder" size="0.006 0.20" pos="-1.28 -1.62 0.20" material="reed" />
+        <geom class="decor" type="capsule" size="0.014 0.04" pos="-1.35 -1.55 0.49" material="reedtop" />
+        <!-- willow on the far right of the frame -->
+        <geom class="decor" type="cylinder" size="0.07 0.55" pos="-2.0 2.3 0.55" material="bark" />
+        <geom class="decor" type="ellipsoid" size="0.65 0.65 0.75" pos="-2.0 2.3 1.25" material="willow" />
+        <!-- a stone and a tree on the left -->
+        <geom class="decor" type="ellipsoid" size="0.09 0.07 0.04" pos="-0.55 -0.55 0.02" material="stone" />
+        <geom class="decor" type="cylinder" size="0.06 0.45" pos="-3.8 -3.2 0.45" material="bark" />
+        <geom class="decor" type="sphere" size="0.5" pos="-3.8 -3.2 1.1" material="leaf2" />
+
+        <!-- ============ S2: yol (big tree + mill) ============ -->
+        <geom class="decor" name="path" type="box" size="2.1 0.13 0.0008" pos="-1.85 9.35 0.0008" euler="0 0 0.33" material="path" />
+        <body name="bigtree" pos="-0.55 10.55 0">
+            <geom class="decor" type="cylinder" size="0.07 0.55" pos="0 0 0.55" material="bark" />
+            <geom class="decor" type="sphere" size="0.42" pos="0 0 1.18" material="leaf" />
+            <geom class="decor" type="sphere" size="0.30" pos="0.25 -0.20 1.00" material="leaf2" />
+            <!-- low branch reaching towards the robots; the object hangs from its tip -->
+            <geom class="decor" type="capsule" size="0.022 0.22" pos="0.13 -0.18 0.52" euler="1.2 0.6 0" material="bark" />
+            <geom class="decor" type="sphere" size="0.10" pos="0.30 -0.36 0.60" material="leaf2" />
+        </body>
+        <geom class="decor" type="cylinder" size="0.04 0.06" pos="-0.55 9.62 0.06" material="stem" />
+        <geom class="decor" type="ellipsoid" size="0.07 0.07 0.035" pos="-0.55 9.62 0.12" material="mushroom" />
+        <geom class="decor" type="cylinder" size="0.025 0.04" pos="-0.68 9.50 0.04" material="stem" />
+        <geom class="decor" type="ellipsoid" size="0.05 0.05 0.025" pos="-0.68 9.50 0.08" material="mushroom" />
+        <!-- the mill -->
+        <geom class="decor" name="mill" type="box" size="0.45 0.45 0.75" pos="-4.2 8.7 0.75" material="wall" />
+        <geom class="decor" name="mill_roof" type="box" size="0.40 0.55 0.40" pos="-4.2 8.7 1.6" euler="0 0.785 0" material="roof" />
+        <geom class="decor" type="box" size="0.04 0.15 0.25" pos="-3.74 8.7 0.25" material="bark" />
+        <body name="mill_hub" mocap="true" pos="-3.68 8.7 1.25">
+            <geom class="decor" type="cylinder" size="0.07 0.05" euler="0 1.5708 0" material="bark" />
+            <geom class="decor" type="box" size="0.02 0.09 0.6" pos="0.03 0 0.6" material="blade" />
+            <geom class="decor" type="box" size="0.02 0.09 0.6" pos="0.03 0 -0.6" material="blade" />
+            <geom class="decor" type="box" size="0.02 0.6 0.09" pos="0.03 0.6 0" material="blade" />
+            <geom class="decor" type="box" size="0.02 0.6 0.09" pos="0.03 -0.6 0" material="blade" />
+        </body>
+        <geom class="decor" type="cylinder" size="0.06 0.4" pos="-2.4 11.9 0.4" material="bark" />
+        <geom class="decor" type="sphere" size="0.45" pos="-2.4 11.9 1.0" material="leaf2" />
+        <geom class="decor" type="ellipsoid" size="0.3 0.25 0.16" pos="-1.8 8.5 0.06" material="leaf" />
+
+        <!-- story object (bell / lantern). world.py places it: hanging from the branch,
+             falling, lying in the grass, or held at the beak. Both variants exist;
+             the unused one is parked far below the floor. -->
+        <body name="obj_bell" mocap="true" pos="0 0 -5">
+            <geom class="decor" type="cylinder" size="0.003 0.03" pos="0 0 0.05" material="string" />
+            <geom class="decor" type="ellipsoid" size="0.024 0.024 0.026" pos="0 0 0.005" material="silver" />
+            <geom class="decor" type="cylinder" size="0.028 0.006" pos="0 0 -0.014" material="silver" />
+            <geom class="decor" type="sphere" size="0.007" pos="0 0 -0.024" material="silver" />
+        </body>
+        <body name="obj_lantern" mocap="true" pos="0 0 -5">
+            <geom class="decor" type="cylinder" size="0.003 0.03" pos="0 0 0.065" material="string" />
+            <geom class="decor" type="cylinder" size="0.022 0.004" pos="0 0 0.033" material="copper" />
+            <geom class="decor" type="cylinder" size="0.017 0.024" pos="0 0 0.005" material="glow" />
+            <geom class="decor" type="cylinder" size="0.022 0.004" pos="0 0 -0.022" material="copper" />
+            <geom class="decor" type="box" size="0.003 0.003 0.024" pos="0.019 0 0.005" material="copper" />
+            <geom class="decor" type="box" size="0.003 0.003 0.024" pos="-0.019 0 0.005" material="copper" />
+        </body>
+
+        <!-- ============ S3: piknik (lake shore, sunset) ============ -->
+        <geom class="decor" name="blanket" type="box" size="0.17 0.24 0.0015" pos="0.20 -9.86 0.0015" material="blanket" />
+        <body name="basket" pos="0.14 -9.62 0">
+            <geom class="decor" type="cylinder" size="0.045 0.03" pos="0 0 0.03" material="basket" />
+            <geom class="decor" type="capsule" size="0.004 0.04" pos="0 0 0.075" euler="1.5708 0 0" material="basket" />
+        </body>
+        <geom class="decor" type="sphere" size="0.016" pos="0.16 -10.00 0.017" material="apple" />
+        <geom class="decor" type="sphere" size="0.016" pos="0.19 -9.97 0.017" material="apple" />
+        <!-- cookie plate right in front of Pitir's seated beak (pecked in "yemek") -->
+        <geom class="decor" type="cylinder" size="0.036 0.0025" pos="0.085 -10.0 0.004" material="cup" />
+        <geom class="decor" type="cylinder" size="0.016 0.004" pos="0.078 -10.012 0.009" material="cookie" />
+        <geom class="decor" type="cylinder" size="0.016 0.004" pos="0.095 -9.99 0.013" material="cookie" />
+        <geom class="decor" type="cylinder" size="0.012 0.016" pos="0.24 -9.80 0.017" material="cup" />
+        <geom class="decor" type="cylinder" size="0.012 0.016" pos="0.24 -9.74 0.017" material="cup" />
+        <geom class="decor" type="cylinder" size="0.06 0.5" pos="-1.9 -11.9 0.5" material="bark" />
+        <geom class="decor" type="sphere" size="0.5" pos="-1.9 -11.9 1.15" material="leaf" />
+        <geom class="decor" type="ellipsoid" size="0.28 0.24 0.15" pos="-1.1 -11.0 0.06" material="leaf2" />
+
+        <!-- ============ clouds (mocap, drift slowly; world.py moves them) ============ -->
+        <body name="cloud0" mocap="true" pos="-25 -12 7"><geom class="decor" type="ellipsoid" size="2.4 1.2 0.6" material="cloud" /><geom class="decor" type="ellipsoid" size="1.4 1.0 0.7" pos="0.8 0.6 0.3" material="cloud" /></body>
+        <body name="cloud1" mocap="true" pos="-28 0 9"><geom class="decor" type="ellipsoid" size="2.8 1.3 0.6" material="cloud" /><geom class="decor" type="ellipsoid" size="1.6 1.0 0.8" pos="-0.7 0.4 0.3" material="cloud" /></body>
+        <body name="cloud2" mocap="true" pos="-24 12 8"><geom class="decor" type="ellipsoid" size="2.2 1.1 0.5" material="cloud" /><geom class="decor" type="ellipsoid" size="1.2 0.9 0.6" pos="0.6 -0.4 0.25" material="cloud" /></body>
+        <body name="cloud3" mocap="true" pos="-30 -24 10"><geom class="decor" type="ellipsoid" size="3.0 1.4 0.7" material="cloud" /></body>
+        <body name="cloud4" mocap="true" pos="-27 24 9"><geom class="decor" type="ellipsoid" size="2.6 1.2 0.6" material="cloud" /><geom class="decor" type="ellipsoid" size="1.3 0.9 0.6" pos="0.9 0.3 0.3" material="cloud" /></body>
+    </worldbody>
+</mujoco>

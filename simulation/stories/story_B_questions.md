@@ -4,105 +4,116 @@ Otomatik üretildi (`story/make_questions.py`). Kaynak: `story_B_questions.json`
 
 **Dağılım:** 5 hareket anı / 5 hareketsiz an
 
-### 1. Fındık etrafına bakındığında solunda ne vardı?
+### 1. Kirpi Dede'ye göre dün gece kaç balık dans etmişti?
 
-- A) Dikenli böğürtlenler  ✔
-- B) Çam kozalakları
-- C) Bir köprü
-- D) Bir ceviz ağacı
+- A) İki  ✔
+- B) Üç
+- C) Dört
+- D) Bir
 
-Doğru cevap: **A** · Tür: **hareket** · Geçtiği an: **32.5–33.8 sn** ("dikenli böğürtlenler") · `etrafa_bakma` jesti penceresinde
+Doğru cevap: **A** · Tür: **hareketsiz** · Geçtiği an: **22.9–23.5 sn** ("iki balığın") · en yakın hareket: `yukari_bakma`, 3.3 sn uzakta
 
-### 2. Fındık'ın öne eğilerek selamladığı kirpinin adı neydi?
+### 2. Fındık etrafına bakındığında kaç serçe gördü?
 
-- A) Koca Diken
-- B) Bilge Diken  ✔
-- C) Bilge Pati
-- D) Yaşlı Dikenli
+- A) Beş
+- B) Yedi  ✔
+- C) Dokuz
+- D) Üç
 
-Doğru cevap: **B** · Tür: **hareket** · Geçtiği an: **56.5–57.6 sn** ("Bilge Diken adlı") · `egilme` jesti penceresinde
+Doğru cevap: **B** · Tür: **hareket** · Geçtiği an: **34.0–34.7 sn** ("yedi serçe") · `etrafa_bakma` jesti penceresinde
 
-### 3. Fındık yere baktığında kumda nasıl izler gördü?
+### 3. Fındık'ın kumda gördüğü izler kaç parmaklıydı?
 
-- A) İki parmaklı
-- B) Üç parmaklı
-- C) Dört parmaklı  ✔
-- D) Beş parmaklı
+- A) Üç
+- B) İki
+- C) Dört  ✔
+- D) Altı
 
-Doğru cevap: **C** · Tür: **hareket** · Geçtiği an: **71.3–72.2 sn** ("dört parmaklı") · `yere_bakma` jesti penceresinde
+Doğru cevap: **C** · Tür: **hareket** · Geçtiği an: **49.1–50.0 sn** ("dört parmaklı") · `yere_bakma` jesti penceresinde
 
-### 4. Fındık bakır feneri ağacın neresinde gördü?
+### 4. Duman, Fındık'a ne getirmişti?
 
-- A) En yüksek dalda
-- B) Kökünün dibinde
-- C) Bir kuş yuvasında
-- D) Büyük bir kovukta  ✔
+- A) Mavi bir düğme  ✔
+- B) Yeşil bir boncuk
+- C) Pembe bir çiçek
+- D) Gri bir tüy
 
-Doğru cevap: **D** · Tür: **hareket** · Geçtiği an: **117.7–118.6 sn** ("büyük bir kovukta") · `yukari_bakma` jesti penceresinde
+Doğru cevap: **A** · Tür: **hareket** · Geçtiği an: **77.1–77.9 sn** ("mavi bir düğme") · `selam_arkadas` jesti penceresinde
 
-### 5. Fındık, Rıfkı'ya ne hakkında bir bilmece sordu?
+### 5. Duman'ın kaç kardeşi vardı?
 
-- A) Ay  ✔
-- B) Güneş
-- C) Yıldızlar
-- D) Yağmur
+- A) Beş
+- B) İki
+- C) Dört
+- D) Üç  ✔
 
-Doğru cevap: **A** · Tür: **hareket** · Geçtiği an: **141.2–141.9 sn** ("ay hakkında") · `bas_sallama` jesti penceresinde
+Doğru cevap: **D** · Tür: **hareketsiz** · Geçtiği an: **86.2–87.1 sn** ("üç kardeşiyle") · en yakın hareket: `bak_ve_salla (arkadas)`, 7.0 sn uzakta
 
-### 6. Fındık'ın tüyleri ne renkti?
+### 6. Fenerin üstünde ne yazıyordu?
 
-- A) Limon sarısı
-- B) Kahverengi  ✔
-- C) Beyaz
-- D) Gri
+- A) Bir yıldız masalı
+- B) Bir ay bilmecesi  ✔
+- C) Bir güneş şiiri
+- D) Bir orman şarkısı
 
-Doğru cevap: **B** · Tür: **hareketsiz** · Geçtiği an: **12.0–13.0 sn** ("kahverengiydi") · en yakın pencere: `etrafa_bakma`, 16.4 sn uzakta
+Doğru cevap: **B** · Tür: **hareketsiz** · Geçtiği an: **120.4–121.2 sn** ("ay bilmecesi") · en yakın hareket: `bas_sallama`, 5.2 sn uzakta
 
-### 7. Fındık fenerin kaybolduğunu hangi gün fark etti?
+### 7. Fındık piknikte ne yedi?
 
-- A) Pazartesi
-- B) Pazar
-- C) Cuma  ✔
-- D) Salı
+- A) Susamlı simit
+- B) Kayısılı turta
+- C) Cevizli çörek  ✔
+- D) Muzlu kurabiye
 
-Doğru cevap: **C** · Tür: **hareketsiz** · Geçtiği an: **17.5–17.8 sn** ("cuma") · en yakın pencere: `etrafa_bakma`, 11.6 sn uzakta
+Doğru cevap: **C** · Tür: **hareket** · Geçtiği an: **138.6–139.5 sn** ("cevizli çöreğini") · `yemek` jesti penceresinde
 
-### 8. Yaşlı kirpi kaç bahar görmüştü?
+### 8. Duman pikniğe ne getirmişti?
 
-- A) Yüz yirmi
-- B) Yüz
-- C) Elli
-- D) Doksan dokuz  ✔
+- A) Fıstıklı kek  ✔
+- B) Vişneli kek
+- C) Tarçınlı kek
+- D) Bademli kek
 
-Doğru cevap: **D** · Tür: **hareketsiz** · Geçtiği an: **46.0–47.2 sn** ("doksan dokuz bahar") · en yakın pencere: `egilme`, 7.3 sn uzakta
+Doğru cevap: **A** · Tür: **hareketsiz** · Geçtiği an: **151.4–152.1 sn** ("fıstıklı kek") · en yakın hareket: `yemek`, 2.9 sn uzakta
 
-### 9. Kedi Duman'ın kaç kardeşi vardı?
+### 9. Güneş batarken gökyüzünde kaç turna vardı?
 
-- A) Üç  ✔
-- B) Dört
-- C) İki
-- D) Beş
+- A) Altı
+- B) On
+- C) Sekiz  ✔
+- D) Dört
 
-Doğru cevap: **A** · Tür: **hareketsiz** · Geçtiği an: **83.5–84.3 sn** ("üç kardeşi") · en yakın pencere: `kafa_egme`, 8.8 sn uzakta
+Doğru cevap: **C** · Tür: **hareket** · Geçtiği an: **160.4–161.1 sn** ("sekiz turna") · `yukari_bakma` jesti penceresinde
 
-### 10. Bilmeceyi dinlemeye kaç baykuş geldi?
+### 10. İki arkadaş bir sonraki pikniği ne zaman yapacaktı?
 
-- A) Yedi
-- B) Altı  ✔
-- C) Beş
-- D) Sekiz
+- A) Salı akşamı
+- B) Pazar öğlesi
+- C) Perşembe sabahı
+- D) Cuma sabahı  ✔
 
-Doğru cevap: **B** · Tür: **hareketsiz** · Geçtiği an: **147.5–148.3 sn** ("altı baykuş") · en yakın pencere: `bas_sallama`, 4.8 sn uzakta
+Doğru cevap: **D** · Tür: **hareketsiz** · Geçtiği an: **178.5–179.2 sn** ("cuma sabahı") · en yakın hareket: `heyecan`, 3.9 sn uzakta
 
-## Jest pencereleri
+## Zaman çizelgesi
 
-| jest | başlangıç | bitiş | pencere | tetikleyici |
-|---|---|---|---|---|
-| etrafa_bakma | 30.5 | 34.1 | 29.5–33.5 | etrafına bakındı |
-| egilme | 55.5 | 58.0 | 54.5–58.5 | öne eğilip |
-| yere_bakma | 70.1 | 73.1 | 69.1–73.1 | yere baktı |
-| kafa_egme | 94.1 | 96.3 | 93.1–97.1 | başını yana eğip |
-| yukari_bakma | 116.2 | 119.2 | 115.2–119.2 | yukarı baktı |
-| bas_sallama | 139.7 | 141.9 | 138.7–142.7 | başını salladı |
-| yerden_alma | 157.8 | 161.4 | 156.8–160.8 | eğilip feneri |
-| donme | 177.5 | 184.0 | 176.5–180.5 | kendi etrafında döndü |
+Pıtır jestleri yalnızca *hareketli* videoda; arkadaş jestleri ve sahne olayları **iki videoda da** var.
+
+| olay | robot | başlangıç | bitiş | pencere | tetikleyici |
+|---|---|---|---|---|---|
+| giris | pitir | 0.0 | 7.5 | -1.0–3.0 | (video basi) |
+| yukari_bakma | pitir | 16.6 | 19.6 | 15.6–19.6 | derin bir nefes |
+| etrafa_bakma | pitir | 32.4 | 36.0 | 31.4–35.4 | etrafına bakındı |
+| yere_bakma | pitir | 47.4 | 50.4 | 46.4–50.4 | yere baktı |
+| bas_sallama | pitir | 60.9 | 63.1 | 59.9–63.9 | Merakına yenildi |
+| sahne geçişi → S2 | dünya | 64.3 | 65.7 | — | Yol, eski değirmenin |
+| selam_arkadas | pitir | 74.4 | 77.6 | 73.4–77.4 | arkadaşına dönüp eğildi |
+| bak_ve_salla | friend | 76.1 | 79.1 | — | arkadaşına dönüp eğildi |
+| yukari_bakma | pitir | 96.4 | 99.4 | 95.4–99.4 | yukarı baktı |
+| nesne: fall | dünya | 103.9 | 103.9 | — | çarpıp çimlere |
+| yerden_alma | pitir | 111.2 | 114.8 | 110.2–114.2 | eğilip feneri |
+| bas_sallama | pitir | 127.4 | 129.6 | 126.4–130.4 | başını salladı |
+| sahne geçişi → S3 | dünya | 130.8 | 132.2 | — | Akşamüstü göl kıyısına |
+| yemek | pitir | 137.5 | 148.5 | 136.5–140.5 | oturdu |
+| bak_ve_salla | friend | 142.3 | 145.3 | — | oturdu |
+| yukari_bakma | pitir | 158.4 | 161.4 | 157.4–161.4 | yukarı baktı |
+| heyecan | pitir | 171.6 | 174.0 | 170.6–174.6 | heyecanla kıpırdandı |

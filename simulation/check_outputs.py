@@ -5,9 +5,11 @@
 - prints frame count / duration of every MP4 in story/out
 - moving/static pairs: identical frame count and duration (error otherwise)
 - audio stream length matches the video
-- saves PNG frames to story/out/check/: for every gesture of every story, the
-  moving frame at mid-gesture next to the static frame at the same time, plus
-  first/last frames.
+- saves PNG frames to story/out/check/: for every event of every story (Pıtır
+  and friend gestures, scene cuts, object events), the moving frame at
+  mid-event next to the static frame at the same time, plus first/last frames.
+- static vs moving outside Pıtır's gestures: frames sampled where NO Pıtır
+  gesture is active must show the same set (mean abs. difference reported).
 """
 
 from __future__ import annotations
@@ -26,7 +28,7 @@ import imageio_ffmpeg
 import numpy as np
 
 from engine import FFMPEG, media_info
-from sim import STORY_DIR
+from world import STORY_DIR
 
 OUT = os.path.join(STORY_DIR, "out")
 CHECK = os.path.join(OUT, "check")
@@ -72,8 +74,24 @@ def main():
             rows = list(csv.DictReader(f))
         for r in rows:
             t = (float(r["baslangic_sn"]) + float(r["bitis_sn"])) / 2
+            if r["jest_adi"].startswith("sahne_gecisi"):
+                t = float(r["bitis_sn"]) + 0.5            # just after the cut
             pair = np.concatenate([frame_at(mv, t)[::2, ::2], frame_at(st, t)[::2, ::2]], 1)
-            iio.imwrite(os.path.join(CHECK, f"{story}_{t:06.1f}s_{r['jest_adi']}.png"), pair)
+            iio.imwrite(os.path.join(CHECK, f"{story}_{t:06.1f}s_{r.get('robot', 'pitir')}_{r['jest_adi']}.png"), pair)
+        # same set/camera/sky outside Pıtır's gestures (difference = Pıtır's small pose
+        # offsets only; a wrong set would give a large difference)
+        busy = [(float(r["baslangic_sn"]) - 0.5, float(r["bitis_sn"]) + 0.5) for r in rows
+                if r.get("robot", "pitir") == "pitir"]
+        diffs = []
+        for t in np.arange(2.0, m["seconds"] - 1, 10.0):
+            if any(a <= t <= b for a, b in busy):
+                continue
+            diffs.append(float(np.abs(frame_at(mv, t).astype(int) - frame_at(st, t).astype(int)).mean()))
+        dmax = max(diffs) if diffs else 0.0
+        same_scene = dmax < 12.0
+        ok &= same_scene
+        print(f"{story}: jest disi anlarda moving/static fark (ort. piksel, max) {dmax:.1f} "
+              f"over {len(diffs)} kare -> {'AYNI SAHNE' if same_scene else 'SAHNE FARKLI!'}")
         last = m["seconds"] - 0.05
         iio.imwrite(os.path.join(CHECK, f"{story}_first_last.png"), np.concatenate(
             [np.concatenate([frame_at(mv, 0)[::2, ::2], frame_at(st, 0)[::2, ::2]], 1),

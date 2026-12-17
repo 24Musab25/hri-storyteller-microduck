@@ -1,13 +1,24 @@
-# Storytelling Microduck — simülasyon videoları
+# Storytelling Microduck — deney videoları (v2)
 
 Microduck'ın MuJoCo simülasyonunda, hazır ONNX politikalarıyla (eğitim yok, CPU)
-HRI deneyi videoları üretir. Anlatıcı hikâyeyi anlatır; robot konuşmaz, hikâyeyi
-jestlerle canlandırır (**moving**) ya da ayakta dengede durur (**static**). İki koşulda ses,
-süre (kare kare), kamera, arka plan ve ışık aynıdır.
+HRI deneyi videoları üretir. Anlatıcı hikâyeyi anlatır, robot konuşmaz.
 
-**Hazır videolar `out/` içinde**, yeniden üretmeye gerek yok:
-`A_moving.mp4`, `A_static.mp4`, `B_moving.mp4`, `B_static.mp4`, `calibration.mp4`,
-dikkat çekme klipleri `attention_*.mp4`, jest zamanları `A_gestures.csv` / `B_gestures.csv`.
+**v2 dünyası.** Göl kıyısında üç set vardır: **S1** yuva (sabah), **S2** değirmen yolu ve
+büyük ağaç (öğle), **S3** göl kenarında piknik (gün batımı). Sahne geçişleri fade ile
+yapılır. Gökyüzü ve ışık set ile birlikte değişir, bulutlar kayar, değirmen döner, böylece
+"zaman geçiyor" hissi verilir. İkinci bir robot olan **arkadaş** (turkuaz) S2 ve S3'te
+sahnededir.
+
+- **moving:** Pıtır hikâyeyi canlandırır. Sahneye yürüyerek girer, etrafına bakar,
+  arkadaşına dönüp selam verir, düşen zili gagasıyla alır, piknikte oturup gagalayarak yer.
+- **static:** Pıtır bütün video boyunca yerinde, ayakta dengede durur.
+
+İki koşulda **her şey aynıdır**: ses, süre (kare kare), setler ve geçişler, kamera,
+ışık, gökyüzü, bulutlar, zilin düşmesi ve arkadaşın tepkileri. Tek fark Pıtır'ın jestleridir.
+
+Tüm komutlar repo kökünden (`microduck_rl/`) çalıştırılır. Repodaki orijinal dosyalara
+dokunulmaz, her şey bu klasördedir. `pyproject.toml` da değişmedi: TTS ve Whisper paketleri
+`uv run --with ...` ile o komut için geçici yüklenir.
 
 ## Kurulum (yalnızca videoları yeniden üretmek için)
 
@@ -31,36 +42,35 @@ dosyaları değiştirilmez (Windows yaması hariç). TTS ve Whisper paketleri
 ## Klasör yapısı
 
 ```
-story/
-  README.md
-  scene_story.xml        sahne (scene_allcollisions.xml'in kopyası): düz çim, sıcak gökyüzü, yumuşak ışık, sabit kamera
-  sim.py                 headless simülasyon (scripts/infer_policy.py'den BAM + PolicyInference import eder)
-  gestures.py            jest kütüphanesi (ad, süre, zamana göre komut)
-  engine.py              zaman çizgisi: jestleri oynatır, 30 fps kare üretir, MP4 yazar, sesi ekler
-  plan.py                kelime zamanları + jest planı -> jest zamanları (≥ 6 sn kuralı burada)
-  story_render.py        ANA KOMUT: bir hikâye videosu üretir
-  make_questions.py      soru taslağını (md) zamanlarla birlikte üretir, 5/5 dağılımını doğrular
+story/   (bu repoda: simulation/)
+  setup/                 kurulum: hazır ONNX politikaları + Windows yaması
+  scene_world.xml        v2 sahnesi (robotsuz): göl, üç set, ışıklar, kameralar, mocap süsler (bulut, değirmen, zil, fener)
+  world.py               iki robotlu dünya: robotları MjSpec ile ekler, BAM aktüatör, her robota kendi politika durumu
+  gestures.py            jest kütüphanesi (v1 ve v2 ortak)
+  engine_world.py        v2 zaman çizgisi: robot olayları + dünya olayları (sahne geçişi, zil), 30 fps kareler
+  engine.py              v1 zaman çizgisi + ortak MP4 yazıcı / ses ekleme
+  plan.py                kelime zamanları + plan JSON -> olay zamanları (≥ 6 sn kuralı, geçiş kontrolü)
+  story_render.py        ANA KOMUT: bir hikâye videosu
+  dry_run.py             render etmeden tüm hikâyeyi simüle eder (~20 sn): düşme, eğim, konum hatası
+  make_questions.py      soru taslağı (md) + 5/5 doğrulaması
   make_extras.py         calibration.mp4 + attention_*.mp4
-  check_outputs.py       süre/kare kontrolü + kontrol kareleri
-  test_gestures.py       her jesti ayrı 6 sn'lik test videosu olarak render eder
-  tts.py                 geçici seslendirme (edge-tts) + kelime zamanları
-  align_whisper.py       GERÇEK kayıt için kelime zamanları (faster-whisper + metin hizalama)
+  check_outputs.py       süre/kare kontrolü + kontrol kareleri + "jest dışında aynı sahne" kontrolü
+  test_world_gestures.py v2 jest testleri (giris, selam_arkadas, yemek, yerden_alma, sahne geçişi)
+  test_world.py          dünya robotu == scripts/infer_policy.py PolicyInference (gözlem farkı 4e-9)
+  tts.py, align_whisper.py   geçici seslendirme / gerçek kayıt için kelime zamanları
+  sim.py, scene_story.xml, test_gestures.py   v1 (tek robot, tek kamera); hâlâ çalışır
   stories/
-    story_A.txt, story_B.txt                   hikâye metinleri
-    story_X.mp3, story_X_words.json            geçici TTS sesi + kelime zamanları
-    story_X_gestures.json                      jest planı: tetikleyici ifade -> jest
-    story_X_questions.json                     soru kaynağı (soru, şıklar, cevap, "anchor" ifadesi)
-    story_X_questions.md                       soru taslağı (otomatik; saniyeler + hareket/hareketsiz türü)
-    calibration_tts.mp3                        "Ses seviyesini ayarlayabilirsiniz" sesi
+    story_X.txt                     hikâye metni
+    story_X.mp3, story_X_words.json geçici TTS + kelime zamanları
+    story_X_plan.json               PLAN: setler, sahne geçişleri, zil, Pıtır ve arkadaş jestleri
+    story_X_questions.json / .md    soru kaynağı / otomatik taslak
+    v1/                             ilk sürümün hikâyeleri ve planları
   out/
     A_moving.mp4  A_static.mp4  B_moving.mp4  B_static.mp4
     A_gestures.csv  B_gestures.csv
     calibration.mp4  attention_sallama|merak|selam|heyecan.mp4
     check/   kontrol kareleri (sol = moving, sağ = static)
-    tests/   jest ölçümleri (metrics.txt); test videoları `test_gestures.py` ile yeniden üretilir
-  setup/
-    patch_windows.py   infer_policy.py Windows yaması
-    policies/          hazır ONNX politikaları (Apache-2.0, microduck politika seti)
+    tests/   jest testleri (world_*.mp4/png, world_metrics.txt; v1: metrics.txt)
 ```
 
 ## Komutlar (sırayla)
@@ -69,115 +79,123 @@ story/
 # 1) Geçici seslendirme (internet gerekir; iki hikâyede aynı ses ve hız)
 uv run --with edge-tts python story/tts.py --story A
 uv run --with edge-tts python story/tts.py --story B
-#    varsayılan: tr-TR-EmelNeural, --rate -10%   (erkek ses: --voice tr-TR-AhmetNeural)
 
-# 2) Soru taslağı + 5/5 kontrolü (ses/metin değişince tekrar çalıştır)
+# 2) Soru taslağı + 5/5 kontrolü (ses/metin/plan değişince tekrar çalıştır)
 uv run python story/make_questions.py --story A
 uv run python story/make_questions.py --story B
 
-# 3) Videolar (dördü paralel çalışınca her biri ~19 dk; 20 çekirdekli makinede ölçüldü)
+# 3) Hızlı prova: render yok, düşme ve konum kontrolü (~20 sn)
+uv run python story/dry_run.py --story A --condition moving
+
+# 4) Videolar (render ağır: kare başına ~0,25 sn, dördü paralel çalışabilir)
 uv run python story/story_render.py --story A --condition moving
 uv run python story/story_render.py --story A --condition static
 uv run python story/story_render.py --story B --condition moving
 uv run python story/story_render.py --story B --condition static
 
-# 4) Ek videolar (~2 dk)
+# 5) Ek videolar ve kontrol
 uv run python story/make_extras.py
-
-# 5) Kontrol: süreler, çiftlerin kare sayısı, kontrol kareleri
 uv run python story/check_outputs.py
-
-# (isteğe bağlı) jestleri tek tek test et
-uv run python story/test_gestures.py                 # hepsi
-uv run python story/test_gestures.py bas_sallama donme
 ```
 
-## Video kuralları (kodda sabit)
+## Plan dosyası (`story_X_plan.json`)
 
-- 1280×720, 30 fps, H.264 + AAC. Video süresi = 1 sn sessizlik + ses + 1 sn sessizlik.
-- Kamera sabit (`story_cam`, robotun 20° sağ-önünde), iki koşulda aynı.
-- Başlamadan önce 2 sn kaydedilmeyen "ısınma": video sakin, ayakta duran robotla başlar.
-- Jest, tetikleyici ifadenin ilk kelimesinden **0,3 sn önce** başlar (`lead_s`); jest bitince
-  robot nötr duruşa (sıfır komut, kafa düz) döner.
-- Bir jestin bitişi ile sonrakinin başlangıcı arası **≥ 6 sn** (`min_gap_s`). İhlal eden
-  jest uyarıyla atlanır; `--strict` verilirse hata verilir.
-- Hareket anı penceresi = jest başlangıcı −1 sn … +3 sn. CSV ve md bu tanımı kullanır.
-- Rastgelelik yok: aynı girdiler kare kare aynı videoyu üretir (doğrulandı).
-- Robot düşerse (gövde eğimi > 45° ya da gövde yüksekliği < 45 mm) render, hangi jestte
-  ve hangi saniyede düştüğünü yazarak hata ile durur.
+```json
+{"first_set": "S1", "story_object": "bell", "lead_s": 0.3, "min_gap_s": 6.0,
+ "world": [{"kind": "cut", "set": "S2", "trigger": "Yol, eski değirmenin", "offset": -1.5},
+           {"kind": "obj", "state": "fall", "trigger": "çarpıp çimlere", "offset": -0.2}],
+ "gestures": [{"gesture": "giris", "at": 0.0},
+              {"gesture": "etrafa_bakma", "trigger": "etrafına bakındı"},
+              {"gesture": "bak_ve_salla", "robot": "friend", "trigger": "arkadaşına dönüp eğildi", "offset": 1.4}]}
+```
 
-`X_gestures.csv` sütunları (saniyeler videonun kendi zaman çizgisine göre, baştaki 1 sn dahil):
-`jest_adi, baslangic_sn, bitis_sn, tetikleyici_kelime, tetikleyici_sn, pencere_basi, pencere_sonu`.
+- Pıtır jesti, tetikleyici ifadenin ilk kelimesinden `lead_s` (0,3 sn) önce başlar.
+  `at` verilirse saniye olarak sabit zamanda başlar. Arkadaş jestleri ve dünya olayları
+  için `offset` kullanılır (tetikleyiciye göre saniye).
+- **Kurallar:** iki Pıtır jesti arası ≥ 6 sn (ihlal eden jest atlanır, `--strict` ile hata
+  verir). Hiçbir jest bir sahne geçişini kesemez (hata). Arkadaş jestleri ≥ 6 sn kuralından
+  muaftır, ama yalnızca Pıtır'ın jest anlarına yakın yerleştirilir: böylece "hareketsiz"
+  anlarda iki videoda da ekranda hiçbir şey hareket etmez.
+- Sahne geçişi: 0,5 sn karar, 0,4 sn siyah (robotlar bu sırada yeni sete taşınır),
+  0,5 sn açılır.
 
-## Gerçek ses kaydı gelince
+## Video kuralları
 
-1. Kaydı koy: örn. `story/stories/kayit_A.wav` (mp3/wav/m4a olur). Kayıt metne birebir
-   uymalı. Küçük sapmalar sorun değil, hizalama bunları tolere eder.
-2. Kelime zamanlarını çıkar (ilk çalıştırmada ~480 MB model indirilir, CPU'da birkaç dakika):
-   ```bash
-   uv run --with faster-whisper python story/align_whisper.py --story A --audio story/stories/kayit_A.wav --out story/stories/kayit_A_words.json
-   ```
-   Betik Whisper'ın tanıdığı kelimeleri hikâye metnine hizalar. Çıktı, metnin kendi
-   kelimeleri ve zamanlarıdır; bu yüzden tetikleyiciler isim yanlış yazılsa bile eşleşir.
-   Eşleşme oranı %85'in altındaysa uyarı verir.
-3. Soru taslağını yeni zamanlarla üret ve 5/5 dağılımını kontrol et:
-   ```bash
-   uv run python story/make_questions.py --story A --words story/stories/kayit_A_words.json
-   ```
-4. Videoları yeniden üret:
-   ```bash
-   uv run python story/story_render.py --story A --condition moving --audio story/stories/kayit_A.wav --words story/stories/kayit_A_words.json
-   uv run python story/story_render.py --story A --condition static --audio story/stories/kayit_A.wav --words story/stories/kayit_A_words.json
-   uv run python story/check_outputs.py
-   ```
-   (`--out-dir` ile TTS videolarının üzerine yazmadan başka klasöre de üretebilirsiniz.)
+- 1280×720, 30 fps, H.264 + AAC. Video = 1 sn sessizlik + ses + 1 sn sessizlik.
+- Her setin kendi sabit kamerası vardır (`cam_S1/S2/S3`), iki koşulda aynıdır.
+- Başlangıçta kaydedilmeyen 2 sn ısınma vardır. moving'de Pıtır bu sırada sahnenin
+  70 cm gerisinde bekler ve video `giris` ile başlar. static'te yerinde durur.
+- Hareket anı penceresi = Pıtır jest başlangıcı −1 sn … +3 sn.
+- "Hareketsiz" soru anı, her Pıtır penceresinden VE ekrandaki her hareketten (Pıtır'ın
+  tüm jest süresi, arkadaş jesti, sahne geçişi, zilin düşüşü) en az 1 sn uzaktadır.
+- Rastgelelik yoktur. Robot düşerse render, robotun adını, jesti ve saniyeyi yazarak durur.
 
-Metni değiştirirseniz: tetikleyici ifadeler (`story_X_gestures.json`) ve soru anchor'ları
-(`story_X_questions.json`) metinde birebir geçmeli. Geçmiyorsa betik hangi ifadenin
-bulunamadığını söyler. Bir ifade metinde birden çok kez geçiyorsa `occurrence` ile
-kaçıncısı olduğunu seçin.
+`X_gestures.csv` sütunları: `jest_adi, robot, sahne, baslangic_sn, bitis_sn,
+tetikleyici_kelime, tetikleyici_sn, pencere_basi, pencere_sonu`.
+
+- `robot = pitir`: yalnızca moving videoda vardır, pencere sütunları doludur.
+- `robot = friend`: arkadaş jestidir, iki videoda da vardır.
+- `robot = dunya`: sahne geçişi (`sahne_gecisi_S2`) ya da nesne olayıdır (`nesne_fall`),
+  iki videoda da vardır.
 
 ## Hikâyeler
 
+İki hikâye aynı iskeleti izler: aynı setler, aynı jestler aynı sırada, aynı tür bilgiler.
+Soru cevapları sahnede **görünmez** (sayılar, isimler, tatlar, günler).
+
 | | A: Pıtır ile Gümüş Zil | B: Fındık ile Bakır Fener |
 |---|---|---|
-| kelime / cümle | 318 / 36 | 320 / 36 |
-| TTS süresi | 182,5 sn | 185,7 sn |
-| jest sayısı | 8 | 8 |
+| arkadaş / göl / nesne | Bulut / Mavi Göl / gümüş zil | Duman / Gümüş Göl / bakır fener |
+| kelime | 319 | 315 |
+| TTS süresi | 182,6 sn | 184,2 sn |
+| Pıtır jesti / arkadaş jesti | 12 / 2 | 12 / 2 |
+| soru dağılımı (TTS) | 5 hareket / 5 hareketsiz | 5 hareket / 5 hareketsiz |
 
-İki hikâye aynı iskeleti izler: aynı sahne sırası, aynı 8 jest türü ve aynı sırada, aynı tür
-somut bilgiler (renk, gün, yaş, kardeş sayısı, hayvan sayısı / sol taraftaki nesne, isim,
-iz, yer, şarkı/bilmece konusu). Jest cümlelerinde soru cevabı, tetikleyici fiilden hemen
-sonra (1–5 kelime içinde) gelir, ki hareket penceresine düşsün. Sınıflandırma
-`make_questions.py` tarafından gerçek kelime zamanlarından hesaplanır. TTS ile sonuç:
-A ve B'de 5 hareket anı / 5 hareketsiz an.
+Akış: S1'de Pıtır yuvasına gelir, sincapları ve izleri görür. S2'de arkadaşıyla buluşur,
+zil daldan düşer ve Pıtır onu gagasıyla alır. S3'te pikniğe oturup çöreğini gagalar,
+gökyüzünde kazları görür.
 
-## Jest kütüphanesi
+## Jest kütüphanesi (v2'de yeni olanlar kalın)
 
-Hepsi tek politika (`velstand.onnx`: yürüme + kafa pozu + gövde pozu) içinde. Sadece
-`oturma` (sitstand) ve `yerden_alma` (ground pick) politika değiştirip velstand'e geri döner.
+| jest | süre | not |
+|---|---|---|
+| **giris** | 7,5 sn | sahnenin 70 cm gerisinden yürüyerek gelir (vx 0,5 ≈ 18 cm/sn, son 15 cm yavaş), durur, yönünü düzeltir. Ölçülen hata 3 cm / 1,5° |
+| **selam_arkadas** | 3,2 sn | kafayı arkadaşa çevirir (yön, robotların konumundan hesaplanır), gövdeyle eğilir |
+| **bak_ve_salla** | 3,0 sn | diğer robota bakıp başını sallar (arkadaşın tepkisi) |
+| **yemek** | 11 sn | sitstand ile oturur, oturur haldeyken 3 kez gagalar (gaga 146 → 96 mm), kalkar, yönünü düzeltir |
+| yerden_alma | 3,6 sn | ground-pick politikası. v2: gaga yere değdiğinde (ölçülen nokta) yerdeki zil gagaya geçer ve set değişene kadar orada kalır (yalnız moving) |
+| etrafa_bakma, yere_bakma, yukari_bakma, bas_sallama, heyecan | 2,2–3,6 sn | kafa/gövde jestleri (v1'deki gibi) |
+| egilme, kafa_egme, bas_hayir, sasirma, uzgun, donme, oturma, yurume_ileri, dikkat_* | | kütüphanede var; dikkat_* attention kliplerinde |
 
-| jest | süre | hikâyede | not |
-|---|---|---|---|
-| etrafa_bakma | 3,6 sn | ✔ | kafa önce sola, sonra sağa |
-| egilme | 2,5 sn | ✔ | gövde ~9° öne + kafa aşağı (selam) |
-| yere_bakma | 3,0 sn | ✔ | kafa aşağı, tut, dön |
-| kafa_egme | 2,2 sn | ✔ | merakla kafa yana (roll + biraz yaw) |
-| yukari_bakma | 3,0 sn | ✔ | kafa yukarı (gökyüzü/ağaç tepesi) |
-| bas_sallama | 2,2 sn | ✔ | evet, 3 baş sallama |
-| yerden_alma | 3,6 sn | ✔ | ground-pick politikası: eğilip gagayla yere dokunur, kalkar |
-| donme | 6,5 sn | ✔ | yerinde 360° tur (~4 sn), sonra kapalı döngüyle başlangıç yönüne oturur |
-| bas_hayir | 2,2 sn | – | hayır, kafa sağa-sola |
-| heyecan | 2,4 sn | – (kalibrasyonda) | yukarı bakıp hızlı kafa kıpırdatma |
-| sasirma | 2,0 sn | – | kafa hızla geri/yukarı |
-| uzgun | 3,2 sn | – | kafa öne düşük |
-| dikkat_* (4 adet) | 3,2 sn | attention klipleri | yüzü kameraya çevirip salla / yatır / selam / kıpırda |
-| oturma | 8,5 sn | – | sitstand ile oturur-kalkar, sonra yönünü düzeltir. Çalışıyor ama uzun ve robot ~6 cm geri kayıyor |
-| yurume_ileri | 9,5 sn | – | ~10 cm ileri, 180° dön, geri gel, 180° dön. Çalışıyor ama çok uzun (pencere tasarımına uymuyor) ve kameraya en yakın anda kafa kadrajın üst kenarına değiyor |
+Ölçülen işaret kuralları `gestures.py` başındadır: `head_pitch +` aşağı, `head_yaw +` robotun
+soluna. Velstand gövde z ve yaw komutlarını takip etmez, geri ve yana yürümeye de tepki
+vermez. **Gaga:** modelde gaga eklemi yoktur, gaga açma mimiği yapılamaz.
 
-Ölçülen işaret kuralları ve sınırlar `gestures.py` başındaki açıklamada. Kısaca:
-`head_pitch +` aşağı, `head_yaw +` robotun soluna bakar; gövde z ve gövde yaw komutları
-velstand tarafından takip edilmiyor; geri ve yana yürüme bu ölçekte tepki vermiyor.
+## Neden "Pıtır sürekli yürüsün" yapılmadı
 
-**Gaga:** modelde gaga eklemi yok (`soft_mouth_top` sabit görsel parça), bu yüzden
-"gaga açma / şaşırma" mimiği yapılamıyor. Duygu yalnızca kafa ve gövdeyle veriliyor.
+Sürekli yürüme iki deney kuralını bozar. Birincisi, hareket ve hareketsiz anlar ayrımı
+(5/5 soru tasarımı): hikâyenin her anı hareket anı olurdu. İkincisi, static koşulunda
+robot yürüyemez, bu yüzden iki koşul arasında sahne ve kadraj farklılaşırdı. Bunun
+yerine zamanın akışı dünya tarafında, iki koşulda aynı şekilde verilir: üç set, fade
+geçişler, sabah → öğle → gün batımı, kayan bulutlar ve dönen değirmen. Pıtır'ın hareketleri
+de hikâyenin akışına bağlıdır: giriş, bakınma, selam, zili alma ve piknikte yemek.
+
+## Gerçek ses kaydı gelince
+
+1. Kelime zamanlarını çıkarın (ilk çalıştırmada ~480 MB model indirilir):
+   ```bash
+   uv run --with faster-whisper python story/align_whisper.py --story A --audio story/stories/kayit_A.wav --out story/stories/kayit_A_words.json
+   ```
+2. Soru dağılımını yeni zamanlarla kontrol edin:
+   ```bash
+   uv run python story/make_questions.py --story A --words story/stories/kayit_A_words.json
+   ```
+3. Videoları yeniden üretin:
+   ```bash
+   uv run python story/story_render.py --story A --condition moving --audio story/stories/kayit_A.wav --words story/stories/kayit_A_words.json
+   uv run python story/story_render.py --story A --condition static --audio story/stories/kayit_A.wav --words story/stories/kayit_A_words.json
+   ```
+
+Metni değiştirirseniz, plan tetikleyicileri ve soru anchor'ları metinde birebir geçmeli.
+Geçmiyorsa betik hangi ifadenin bulunamadığını söyler. Kayıt hızı farklıysa bir jest
+sahne geçişiyle çakışabilir. Betik bunu hata ile bildirir, `offset` değerini ayarlayın.

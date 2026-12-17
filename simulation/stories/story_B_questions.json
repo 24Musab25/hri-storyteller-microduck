@@ -1,124 +1,124 @@
 {
- "_info": "Soru kaynagi. anchor: cevabin gectigi ifade (metinde birebir). tip: amaclanan tur (hareket / hareketsiz). make_questions.py zamani ve gercek turu kelime zamanlarindan hesaplar.",
+ "_info": "Soru kaynagi (v2). anchor: cevabin gectigi ifade (metinde birebir). tip: amaclanan tur (hareket / hareketsiz). make_questions.py zamani ve gercek turu kelime zamanlarindan hesaplar. Cevaplar sahnede GORUNMEZ (sayilar, isimler, tatlar, gunler).",
  "questions": [
   {
-   "q": "Fındık etrafına bakındığında solunda ne vardı?",
+   "q": "Kirpi Dede'ye göre dün gece kaç balık dans etmişti?",
    "options": [
-    "Dikenli böğürtlenler",
-    "Çam kozalakları",
-    "Bir köprü",
-    "Bir ceviz ağacı"
+    "İki",
+    "Üç",
+    "Dört",
+    "Bir"
    ],
    "answer": 0,
-   "anchor": "dikenli böğürtlenler",
-   "tip": "hareket"
+   "anchor": "iki balığın",
+   "tip": "hareketsiz"
   },
   {
-   "q": "Fındık'ın öne eğilerek selamladığı kirpinin adı neydi?",
+   "q": "Fındık etrafına bakındığında kaç serçe gördü?",
    "options": [
-    "Koca Diken",
-    "Bilge Diken",
-    "Bilge Pati",
-    "Yaşlı Dikenli"
+    "Beş",
+    "Yedi",
+    "Dokuz",
+    "Üç"
    ],
    "answer": 1,
-   "anchor": "Bilge Diken adlı",
+   "anchor": "yedi serçe",
    "tip": "hareket"
   },
   {
-   "q": "Fındık yere baktığında kumda nasıl izler gördü?",
+   "q": "Fındık'ın kumda gördüğü izler kaç parmaklıydı?",
    "options": [
-    "İki parmaklı",
-    "Üç parmaklı",
-    "Dört parmaklı",
-    "Beş parmaklı"
+    "Üç",
+    "İki",
+    "Dört",
+    "Altı"
    ],
    "answer": 2,
    "anchor": "dört parmaklı",
    "tip": "hareket"
   },
   {
-   "q": "Fındık bakır feneri ağacın neresinde gördü?",
+   "q": "Duman, Fındık'a ne getirmişti?",
    "options": [
-    "En yüksek dalda",
-    "Kökünün dibinde",
-    "Bir kuş yuvasında",
-    "Büyük bir kovukta"
-   ],
-   "answer": 3,
-   "anchor": "büyük bir kovukta",
-   "tip": "hareket"
-  },
-  {
-   "q": "Fındık, Rıfkı'ya ne hakkında bir bilmece sordu?",
-   "options": [
-    "Ay",
-    "Güneş",
-    "Yıldızlar",
-    "Yağmur"
+    "Mavi bir düğme",
+    "Yeşil bir boncuk",
+    "Pembe bir çiçek",
+    "Gri bir tüy"
    ],
    "answer": 0,
-   "anchor": "ay hakkında",
+   "anchor": "mavi bir düğme",
    "tip": "hareket"
   },
   {
-   "q": "Fındık'ın tüyleri ne renkti?",
+   "q": "Duman'ın kaç kardeşi vardı?",
    "options": [
-    "Limon sarısı",
-    "Kahverengi",
-    "Beyaz",
-    "Gri"
+    "Beş",
+    "İki",
+    "Dört",
+    "Üç"
    ],
-   "answer": 1,
-   "anchor": "kahverengiydi",
+   "answer": 3,
+   "anchor": "üç kardeşiyle",
    "tip": "hareketsiz"
   },
   {
-   "q": "Fındık fenerin kaybolduğunu hangi gün fark etti?",
+   "q": "Fenerin üstünde ne yazıyordu?",
    "options": [
-    "Pazartesi",
-    "Pazar",
-    "Cuma",
-    "Salı"
+    "Bir yıldız masalı",
+    "Bir ay bilmecesi",
+    "Bir güneş şiiri",
+    "Bir orman şarkısı"
+   ],
+   "answer": 1,
+   "anchor": "ay bilmecesi",
+   "tip": "hareketsiz"
+  },
+  {
+   "q": "Fındık piknikte ne yedi?",
+   "options": [
+    "Susamlı simit",
+    "Kayısılı turta",
+    "Cevizli çörek",
+    "Muzlu kurabiye"
    ],
    "answer": 2,
-   "anchor": "cuma",
-   "tip": "hareketsiz"
+   "anchor": "cevizli çöreğini",
+   "tip": "hareket"
   },
   {
-   "q": "Yaşlı kirpi kaç bahar görmüştü?",
+   "q": "Duman pikniğe ne getirmişti?",
    "options": [
-    "Yüz yirmi",
-    "Yüz",
-    "Elli",
-    "Doksan dokuz"
-   ],
-   "answer": 3,
-   "anchor": "doksan dokuz bahar",
-   "tip": "hareketsiz"
-  },
-  {
-   "q": "Kedi Duman'ın kaç kardeşi vardı?",
-   "options": [
-    "Üç",
-    "Dört",
-    "İki",
-    "Beş"
+    "Fıstıklı kek",
+    "Vişneli kek",
+    "Tarçınlı kek",
+    "Bademli kek"
    ],
    "answer": 0,
-   "anchor": "üç kardeşi",
+   "anchor": "fıstıklı kek",
    "tip": "hareketsiz"
   },
   {
-   "q": "Bilmeceyi dinlemeye kaç baykuş geldi?",
+   "q": "Güneş batarken gökyüzünde kaç turna vardı?",
    "options": [
-    "Yedi",
     "Altı",
-    "Beş",
-    "Sekiz"
+    "On",
+    "Sekiz",
+    "Dört"
    ],
-   "answer": 1,
-   "anchor": "altı baykuş",
+   "answer": 2,
+   "anchor": "sekiz turna",
+   "tip": "hareket"
+  },
+  {
+   "q": "İki arkadaş bir sonraki pikniği ne zaman yapacaktı?",
+   "options": [
+    "Salı akşamı",
+    "Pazar öğlesi",
+    "Perşembe sabahı",
+    "Cuma sabahı"
+   ],
+   "answer": 3,
+   "anchor": "cuma sabahı",
    "tip": "hareketsiz"
   }
  ]

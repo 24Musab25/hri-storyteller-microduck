@@ -1,9 +1,18 @@
-jest_adi,baslangic_sn,bitis_sn,tetikleyici_kelime,tetikleyici_sn,pencere_basi,pencere_sonu
-etrafa_bakma,30.464,34.064,etrafına bakındı,30.764,29.464,33.464
-egilme,55.506,58.006,öne eğilip,55.806,54.506,58.506
-yere_bakma,70.144,73.144,yere baktı,70.444,69.144,73.144
-kafa_egme,94.075,96.275,başını yana eğip,94.375,93.075,97.075
-yukari_bakma,116.242,119.242,yukarı baktı,116.542,115.242,119.242
-bas_sallama,139.700,141.900,başını salladı,140.000,138.700,142.700
-yerden_alma,157.825,161.425,eğilip feneri,158.125,156.825,160.825
-donme,177.478,183.978,kendi etrafında döndü,177.778,176.478,180.478
+jest_adi,robot,sahne,baslangic_sn,bitis_sn,tetikleyici_kelime,tetikleyici_sn,pencere_basi,pencere_sonu
+giris,pitir,S1,0.000,7.500,(video basi),0.000,-1.000,3.000
+yukari_bakma,pitir,S1,16.603,19.603,derin bir nefes,16.903,15.603,19.603
+etrafa_bakma,pitir,S1,32.367,35.967,etrafına bakındı,32.667,31.367,35.367
+yere_bakma,pitir,S1,47.436,50.436,yere baktı,47.736,46.436,50.436
+bas_sallama,pitir,S1,60.936,63.136,Merakına yenildi,61.236,59.936,63.936
+sahne_gecisi_S2,dunya,S2,64.292,65.692,"Yol, eski değirmenin",64.292,,
+selam_arkadas,pitir,S2,74.436,77.636,arkadaşına dönüp eğildi,74.736,73.436,77.436
+bak_ve_salla,friend,S2,76.136,79.136,arkadaşına dönüp eğildi,74.736,,
+yukari_bakma,pitir,S2,96.381,99.381,yukarı baktı,96.681,95.381,99.381
+nesne_fall,dunya,S2,103.925,103.925,çarpıp çimlere,103.925,,
+yerden_alma,pitir,S2,111.186,114.786,eğilip feneri,111.486,110.186,114.186
+bas_sallama,pitir,S2,127.422,129.622,başını salladı,127.722,126.422,130.422
+sahne_gecisi_S3,dunya,S3,130.833,132.233,Akşamüstü göl kıyısına,130.833,,
+yemek,pitir,S3,137.492,148.492,oturdu,137.792,136.492,140.492
+bak_ve_salla,friend,S3,142.292,145.292,oturdu,137.792,,
+yukari_bakma,pitir,S3,158.381,161.381,yukarı baktı,158.681,157.381,161.381
+heyecan,pitir,S3,171.589,173.989,heyecanla kıpırdandı,171.889,170.589,174.589

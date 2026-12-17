@@ -142,6 +142,13 @@ class StorySim:
         qw, qx, qy, qz = self.data.qpos[self.qadr + 3:self.qadr + 7]
         return math.atan2(2 * (qw * qz + qx * qy), 1 - 2 * (qy * qy + qz * qz))
 
+    # same names as world.Robot, so gestures.py drives both
+    def pos(self):
+        return self.trunk_pos()
+
+    def yaw(self):
+        return self.trunk_yaw()
+
     def tilt_deg(self):
         g = self.policy.get_projected_gravity()
         return math.degrees(math.acos(float(np.clip(-g[2], -1.0, 1.0))))
