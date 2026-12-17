@@ -85,6 +85,19 @@ dosyalarından okur:
 
 `duck_action` dolu olan her satır jest sayılır; jest yoksa `""` yaz.
 
+## Simülasyon videoları (`simulation/`)
+
+Hikâye videoları MuJoCo simülasyonunda, Microduck'ın hazır politikalarıyla üretildi.
+Ayrıntılar ve yeniden üretme adımları: [`simulation/README.md`](simulation/README.md).
+
+- `simulation/out/`: `A_moving.mp4`, `A_static.mp4`, `B_moving.mp4`, `B_static.mp4`
+  (iki koşul kare kare aynı uzunlukta), `calibration.mp4` (~40 sn) ve dikkat dağılınca
+  gösterilecek kısa klipler `attention_*.mp4` (3,6 sn).
+- `simulation/out/A_gestures.csv`, `B_gestures.csv`: jest başlangıç/bitiş zamanları ve
+  hareket penceresi (başlangıç −1 sn … +3 sn), videonun zaman çizgisine göre.
+- `simulation/stories/`: hikâye metinleri, geçici TTS sesi, soru taslakları
+  (`story_X_questions.md`, 5 hareket anı + 5 hareketsiz an).
+
 ## Git
 
 Herkes `main`'e, kendi klasörünü gönderir:

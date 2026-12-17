@@ -1,0 +1,1595 @@
+{
+ "source": "edge-tts tr-TR-EmelNeural rate=-10%",
+ "words": [
+  {
+   "word": "Pıtır",
+   "start": 0.106,
+   "end": 0.439
+  },
+  {
+   "word": "ile",
+   "start": 0.439,
+   "end": 0.661
+  },
+  {
+   "word": "Gümüş",
+   "start": 0.661,
+   "end": 1.036
+  },
+  {
+   "word": "Zil",
+   "start": 1.036,
+   "end": 1.369
+  },
+  {
+   "word": "Mavi",
+   "start": 2.472,
+   "end": 2.847
+  },
+  {
+   "word": "Göl'ün",
+   "start": 2.861,
+   "end": 3.25
+  },
+  {
+   "word": "kıyısında",
+   "start": 3.25,
+   "end": 3.889
+  },
+  {
+   "word": "sazların",
+   "start": 4.0,
+   "end": 4.556
+  },
+  {
+   "word": "arasındaki",
+   "start": 4.556,
+   "end": 5.167
+  },
+  {
+   "word": "küçük",
+   "start": 5.167,
+   "end": 5.5
+  },
+  {
+   "word": "bir",
+   "start": 5.5,
+   "end": 5.625
+  },
+  {
+   "word": "yuvada",
+   "start": 5.625,
+   "end": 6.083
+  },
+  {
+   "word": "Pıtır",
+   "start": 6.264,
+   "end": 6.569
+  },
+  {
+   "word": "adında",
+   "start": 6.569,
+   "end": 6.958
+  },
+  {
+   "word": "minik",
+   "start": 6.958,
+   "end": 7.25
+  },
+  {
+   "word": "bir",
+   "start": 7.264,
+   "end": 7.389
+  },
+  {
+   "word": "ördek",
+   "start": 7.389,
+   "end": 7.778
+  },
+  {
+   "word": "yaşardı",
+   "start": 7.778,
+   "end": 8.403
+  },
+  {
+   "word": "Pıtır'ın",
+   "start": 9.736,
+   "end": 10.125
+  },
+  {
+   "word": "tüyleri",
+   "start": 10.125,
+   "end": 10.569
+  },
+  {
+   "word": "limon",
+   "start": 10.569,
+   "end": 10.917
+  },
+  {
+   "word": "sarısıydı",
+   "start": 10.917,
+   "end": 11.611
+  },
+  {
+   "word": "ve",
+   "start": 11.681,
+   "end": 11.847
+  },
+  {
+   "word": "boynunda",
+   "start": 11.847,
+   "end": 12.403
+  },
+  {
+   "word": "annesinin",
+   "start": 12.403,
+   "end": 13.069
+  },
+  {
+   "word": "ördüğü",
+   "start": 13.083,
+   "end": 13.5
+  },
+  {
+   "word": "yeşil",
+   "start": 13.5,
+   "end": 13.875
+  },
+  {
+   "word": "bir",
+   "start": 13.875,
+   "end": 14.0
+  },
+  {
+   "word": "atkı",
+   "start": 14.0,
+   "end": 14.319
+  },
+  {
+   "word": "vardı",
+   "start": 14.319,
+   "end": 14.806
+  },
+  {
+   "word": "Bir",
+   "start": 16.111,
+   "end": 16.333
+  },
+  {
+   "word": "pazartesi",
+   "start": 16.347,
+   "end": 17.014
+  },
+  {
+   "word": "sabahı",
+   "start": 17.014,
+   "end": 17.417
+  },
+  {
+   "word": "Pıtır",
+   "start": 17.431,
+   "end": 17.708
+  },
+  {
+   "word": "uyandığında",
+   "start": 17.708,
+   "end": 18.458
+  },
+  {
+   "word": "kapısındaki",
+   "start": 18.681,
+   "end": 19.347
+  },
+  {
+   "word": "gümüş",
+   "start": 19.347,
+   "end": 19.681
+  },
+  {
+   "word": "zilin",
+   "start": 19.681,
+   "end": 20.0
+  },
+  {
+   "word": "yerinde",
+   "start": 20.0,
+   "end": 20.417
+  },
+  {
+   "word": "olmadığını",
+   "start": 20.417,
+   "end": 21.014
+  },
+  {
+   "word": "fark",
+   "start": 21.014,
+   "end": 21.292
+  },
+  {
+   "word": "etti",
+   "start": 21.292,
+   "end": 21.722
+  },
+  {
+   "word": "Bu",
+   "start": 22.986,
+   "end": 23.139
+  },
+  {
+   "word": "zil",
+   "start": 23.153,
+   "end": 23.417
+  },
+  {
+   "word": "ona",
+   "start": 23.417,
+   "end": 23.625
+  },
+  {
+   "word": "dedesinden",
+   "start": 23.625,
+   "end": 24.319
+  },
+  {
+   "word": "kalmıştı",
+   "start": 24.319,
+   "end": 24.972
+  },
+  {
+   "word": "ve",
+   "start": 25.083,
+   "end": 25.25
+  },
+  {
+   "word": "rüzgâr",
+   "start": 25.25,
+   "end": 25.708
+  },
+  {
+   "word": "estikçe",
+   "start": 25.708,
+   "end": 26.208
+  },
+  {
+   "word": "tatlı",
+   "start": 26.222,
+   "end": 26.569
+  },
+  {
+   "word": "tatlı",
+   "start": 26.569,
+   "end": 26.931
+  },
+  {
+   "word": "çınlardı",
+   "start": 26.931,
+   "end": 27.625
+  },
+  {
+   "word": "Pıtır",
+   "start": 28.889,
+   "end": 29.153
+  },
+  {
+   "word": "etrafına",
+   "start": 29.153,
+   "end": 29.625
+  },
+  {
+   "word": "bakındı",
+   "start": 29.625,
+   "end": 30.167
+  },
+  {
+   "word": "solda",
+   "start": 30.444,
+   "end": 30.833
+  },
+  {
+   "word": "yaşlı",
+   "start": 30.833,
+   "end": 31.222
+  },
+  {
+   "word": "bir",
+   "start": 31.222,
+   "end": 31.319
+  },
+  {
+   "word": "söğüt",
+   "start": 31.319,
+   "end": 31.708
+  },
+  {
+   "word": "sağda",
+   "start": 31.847,
+   "end": 32.236
+  },
+  {
+   "word": "uzun",
+   "start": 32.236,
+   "end": 32.583
+  },
+  {
+   "word": "sazlar",
+   "start": 32.583,
+   "end": 33.069
+  },
+  {
+   "word": "vardı",
+   "start": 33.069,
+   "end": 33.514
+  },
+  {
+   "word": "ama",
+   "start": 33.833,
+   "end": 34.069
+  },
+  {
+   "word": "zil",
+   "start": 34.069,
+   "end": 34.319
+  },
+  {
+   "word": "hiçbir",
+   "start": 34.319,
+   "end": 34.694
+  },
+  {
+   "word": "yerde",
+   "start": 34.694,
+   "end": 35.042
+  },
+  {
+   "word": "görünmüyordu",
+   "start": 35.042,
+   "end": 35.903
+  },
+  {
+   "word": "Kıyı",
+   "start": 37.889,
+   "end": 38.153
+  },
+  {
+   "word": "boyunca",
+   "start": 38.153,
+   "end": 38.639
+  },
+  {
+   "word": "yürürken",
+   "start": 38.639,
+   "end": 39.264
+  },
+  {
+   "word": "yaşlı",
+   "start": 39.292,
+   "end": 39.694
+  },
+  {
+   "word": "bir",
+   "start": 39.694,
+   "end": 39.806
+  },
+  {
+   "word": "kurbağaya",
+   "start": 39.819,
+   "end": 40.319
+  },
+  {
+   "word": "rastladı",
+   "start": 40.319,
+   "end": 40.986
+  },
+  {
+   "word": "Bu",
+   "start": 42.167,
+   "end": 42.319
+  },
+  {
+   "word": "kurbağa",
+   "start": 42.333,
+   "end": 42.75
+  },
+  {
+   "word": "tam",
+   "start": 42.792,
+   "end": 43.069
+  },
+  {
+   "word": "yüz",
+   "start": 43.083,
+   "end": 43.347
+  },
+  {
+   "word": "yirmi",
+   "start": 43.347,
+   "end": 43.667
+  },
+  {
+   "word": "kış",
+   "start": 43.681,
+   "end": 43.986
+  },
+  {
+   "word": "görmüştü",
+   "start": 43.986,
+   "end": 44.625
+  },
+  {
+   "word": "ve",
+   "start": 44.681,
+   "end": 44.847
+  },
+  {
+   "word": "göldeki",
+   "start": 44.847,
+   "end": 45.361
+  },
+  {
+   "word": "herkes",
+   "start": 45.361,
+   "end": 45.931
+  },
+  {
+   "word": "ona",
+   "start": 45.958,
+   "end": 46.181
+  },
+  {
+   "word": "danışırdı",
+   "start": 46.181,
+   "end": 46.875
+  },
+  {
+   "word": "Şimdi",
+   "start": 48.056,
+   "end": 48.472
+  },
+  {
+   "word": "bir",
+   "start": 48.472,
+   "end": 48.639
+  },
+  {
+   "word": "taşın",
+   "start": 48.639,
+   "end": 49.014
+  },
+  {
+   "word": "üstünde",
+   "start": 49.028,
+   "end": 49.542
+  },
+  {
+   "word": "güneşleniyordu",
+   "start": 49.542,
+   "end": 50.597
+  },
+  {
+   "word": "Pıtır",
+   "start": 51.764,
+   "end": 52.069
+  },
+  {
+   "word": "öne",
+   "start": 52.069,
+   "end": 52.306
+  },
+  {
+   "word": "eğilip",
+   "start": 52.306,
+   "end": 52.681
+  },
+  {
+   "word": "Kara",
+   "start": 52.708,
+   "end": 52.972
+  },
+  {
+   "word": "Bıyık",
+   "start": 52.972,
+   "end": 53.25
+  },
+  {
+   "word": "adlı",
+   "start": 53.278,
+   "end": 53.583
+  },
+  {
+   "word": "kurbağayı",
+   "start": 53.583,
+   "end": 54.083
+  },
+  {
+   "word": "selamladı",
+   "start": 54.083,
+   "end": 54.778
+  },
+  {
+   "word": "Kara",
+   "start": 55.986,
+   "end": 56.25
+  },
+  {
+   "word": "Bıyık",
+   "start": 56.25,
+   "end": 56.528
+  },
+  {
+   "word": "gözlerini",
+   "start": 56.542,
+   "end": 57.111
+  },
+  {
+   "word": "kırpıştırdı",
+   "start": 57.125,
+   "end": 57.917
+  },
+  {
+   "word": "Dün",
+   "start": 58.194,
+   "end": 58.431
+  },
+  {
+   "word": "gece",
+   "start": 58.444,
+   "end": 58.736
+  },
+  {
+   "word": "rüzgâr",
+   "start": 58.736,
+   "end": 59.222
+  },
+  {
+   "word": "çok",
+   "start": 59.236,
+   "end": 59.458
+  },
+  {
+   "word": "sert",
+   "start": 59.458,
+   "end": 59.806
+  },
+  {
+   "word": "esti",
+   "start": 59.819,
+   "end": 60.236
+  },
+  {
+   "word": "küçük",
+   "start": 60.444,
+   "end": 60.75
+  },
+  {
+   "word": "dostum",
+   "start": 60.764,
+   "end": 61.222
+  },
+  {
+   "word": "Kıyıdaki",
+   "start": 62.583,
+   "end": 63.083
+  },
+  {
+   "word": "çamura",
+   "start": 63.097,
+   "end": 63.514
+  },
+  {
+   "word": "bir",
+   "start": 63.514,
+   "end": 63.681
+  },
+  {
+   "word": "bak",
+   "start": 63.681,
+   "end": 63.958
+  },
+  {
+   "word": "Pıtır",
+   "start": 65.167,
+   "end": 65.486
+  },
+  {
+   "word": "yere",
+   "start": 65.486,
+   "end": 65.764
+  },
+  {
+   "word": "baktı",
+   "start": 65.764,
+   "end": 66.194
+  },
+  {
+   "word": "ve",
+   "start": 66.208,
+   "end": 66.375
+  },
+  {
+   "word": "üç",
+   "start": 66.389,
+   "end": 66.597
+  },
+  {
+   "word": "parmaklı",
+   "start": 66.667,
+   "end": 67.181
+  },
+  {
+   "word": "küçük",
+   "start": 67.181,
+   "end": 67.514
+  },
+  {
+   "word": "izler",
+   "start": 67.514,
+   "end": 67.944
+  },
+  {
+   "word": "gördü",
+   "start": 67.944,
+   "end": 68.431
+  },
+  {
+   "word": "izler",
+   "start": 68.694,
+   "end": 69.139
+  },
+  {
+   "word": "eski",
+   "start": 69.139,
+   "end": 69.444
+  },
+  {
+   "word": "değirmene",
+   "start": 69.444,
+   "end": 69.944
+  },
+  {
+   "word": "gidiyordu",
+   "start": 69.944,
+   "end": 70.639
+  },
+  {
+   "word": "Değirmenin",
+   "start": 72.333,
+   "end": 72.931
+  },
+  {
+   "word": "yanında",
+   "start": 72.931,
+   "end": 73.431
+  },
+  {
+   "word": "bir",
+   "start": 73.528,
+   "end": 73.75
+  },
+  {
+   "word": "mantarın",
+   "start": 73.75,
+   "end": 74.222
+  },
+  {
+   "word": "altında",
+   "start": 74.222,
+   "end": 74.806
+  },
+  {
+   "word": "Pamuk",
+   "start": 74.986,
+   "end": 75.333
+  },
+  {
+   "word": "adında",
+   "start": 75.333,
+   "end": 75.722
+  },
+  {
+   "word": "beyaz",
+   "start": 75.722,
+   "end": 76.097
+  },
+  {
+   "word": "bir",
+   "start": 76.097,
+   "end": 76.194
+  },
+  {
+   "word": "tavşan",
+   "start": 76.194,
+   "end": 76.667
+  },
+  {
+   "word": "oturuyordu",
+   "start": 76.667,
+   "end": 77.458
+  },
+  {
+   "word": "Pamuk'un",
+   "start": 79.431,
+   "end": 79.861
+  },
+  {
+   "word": "dört",
+   "start": 79.875,
+   "end": 80.153
+  },
+  {
+   "word": "kardeşi",
+   "start": 80.167,
+   "end": 80.722
+  },
+  {
+   "word": "vardı",
+   "start": 80.722,
+   "end": 81.222
+  },
+  {
+   "word": "İzleri",
+   "start": 82.389,
+   "end": 82.833
+  },
+  {
+   "word": "görünce",
+   "start": 82.833,
+   "end": 83.306
+  },
+  {
+   "word": "hemen",
+   "start": 83.306,
+   "end": 83.694
+  },
+  {
+   "word": "tanıdı",
+   "start": 83.694,
+   "end": 84.167
+  },
+  {
+   "word": "Bunlar",
+   "start": 84.431,
+   "end": 84.917
+  },
+  {
+   "word": "Saksağan",
+   "start": 84.917,
+   "end": 85.444
+  },
+  {
+   "word": "Şakir'in",
+   "start": 85.444,
+   "end": 86.042
+  },
+  {
+   "word": "izleri",
+   "start": 86.042,
+   "end": 86.528
+  },
+  {
+   "word": "Şakir",
+   "start": 87.722,
+   "end": 88.236
+  },
+  {
+   "word": "parlak",
+   "start": 88.264,
+   "end": 88.694
+  },
+  {
+   "word": "şeylere",
+   "start": 88.694,
+   "end": 89.167
+  },
+  {
+   "word": "bayılır",
+   "start": 89.167,
+   "end": 89.667
+  },
+  {
+   "word": "Pıtır",
+   "start": 90.819,
+   "end": 91.111
+  },
+  {
+   "word": "başını",
+   "start": 91.111,
+   "end": 91.528
+  },
+  {
+   "word": "yana",
+   "start": 91.528,
+   "end": 91.806
+  },
+  {
+   "word": "eğip",
+   "start": 91.806,
+   "end": 92.056
+  },
+  {
+   "word": "sordu",
+   "start": 92.069,
+   "end": 92.583
+  },
+  {
+   "word": "Şakir",
+   "start": 92.819,
+   "end": 93.264
+  },
+  {
+   "word": "kestane",
+   "start": 93.278,
+   "end": 93.819
+  },
+  {
+   "word": "ağacında",
+   "start": 93.819,
+   "end": 94.319
+  },
+  {
+   "word": "mı",
+   "start": 94.319,
+   "end": 94.444
+  },
+  {
+   "word": "yaşar",
+   "start": 94.444,
+   "end": 94.903
+  },
+  {
+   "word": "Evet",
+   "start": 96.083,
+   "end": 96.431
+  },
+  {
+   "word": "dedi",
+   "start": 96.486,
+   "end": 96.778
+  },
+  {
+   "word": "Pamuk",
+   "start": 96.792,
+   "end": 97.167
+  },
+  {
+   "word": "tepedeki",
+   "start": 97.264,
+   "end": 97.806
+  },
+  {
+   "word": "kestane",
+   "start": 97.806,
+   "end": 98.347
+  },
+  {
+   "word": "ağacında",
+   "start": 98.347,
+   "end": 98.931
+  },
+  {
+   "word": "Pıtır",
+   "start": 100.111,
+   "end": 100.431
+  },
+  {
+   "word": "hemen",
+   "start": 100.431,
+   "end": 100.833
+  },
+  {
+   "word": "tepeye",
+   "start": 100.833,
+   "end": 101.25
+  },
+  {
+   "word": "doğru",
+   "start": 101.25,
+   "end": 101.611
+  },
+  {
+   "word": "yola",
+   "start": 101.611,
+   "end": 101.889
+  },
+  {
+   "word": "koyuldu",
+   "start": 101.903,
+   "end": 102.514
+  },
+  {
+   "word": "Patikanın",
+   "start": 103.722,
+   "end": 104.347
+  },
+  {
+   "word": "iki",
+   "start": 104.403,
+   "end": 104.681
+  },
+  {
+   "word": "yanında",
+   "start": 104.681,
+   "end": 105.139
+  },
+  {
+   "word": "mor",
+   "start": 105.139,
+   "end": 105.403
+  },
+  {
+   "word": "menekşeler",
+   "start": 105.403,
+   "end": 106.028
+  },
+  {
+   "word": "açmıştı",
+   "start": 106.028,
+   "end": 106.681
+  },
+  {
+   "word": "Yarı",
+   "start": 107.833,
+   "end": 108.111
+  },
+  {
+   "word": "yolda",
+   "start": 108.111,
+   "end": 108.556
+  },
+  {
+   "word": "bir",
+   "start": 108.625,
+   "end": 108.903
+  },
+  {
+   "word": "yaprağın",
+   "start": 108.903,
+   "end": 109.389
+  },
+  {
+   "word": "gölgesinde",
+   "start": 109.403,
+   "end": 110.125
+  },
+  {
+   "word": "biraz",
+   "start": 110.125,
+   "end": 110.514
+  },
+  {
+   "word": "dinlendi",
+   "start": 110.514,
+   "end": 111.194
+  },
+  {
+   "word": "Ağacın",
+   "start": 112.417,
+   "end": 112.806
+  },
+  {
+   "word": "dibine",
+   "start": 112.806,
+   "end": 113.194
+  },
+  {
+   "word": "varınca",
+   "start": 113.194,
+   "end": 113.653
+  },
+  {
+   "word": "yukarı",
+   "start": 113.653,
+   "end": 114.014
+  },
+  {
+   "word": "baktı",
+   "start": 114.014,
+   "end": 114.458
+  },
+  {
+   "word": "ve",
+   "start": 114.625,
+   "end": 114.792
+  },
+  {
+   "word": "en",
+   "start": 114.806,
+   "end": 115.056
+  },
+  {
+   "word": "yüksek",
+   "start": 115.056,
+   "end": 115.444
+  },
+  {
+   "word": "dalda",
+   "start": 115.444,
+   "end": 115.806
+  },
+  {
+   "word": "gümüş",
+   "start": 115.806,
+   "end": 116.139
+  },
+  {
+   "word": "zilini",
+   "start": 116.139,
+   "end": 116.528
+  },
+  {
+   "word": "gördü",
+   "start": 116.528,
+   "end": 117.014
+  },
+  {
+   "word": "Saksağan",
+   "start": 118.292,
+   "end": 118.861
+  },
+  {
+   "word": "Şakir",
+   "start": 118.861,
+   "end": 119.333
+  },
+  {
+   "word": "daldan",
+   "start": 119.333,
+   "end": 119.792
+  },
+  {
+   "word": "aşağı",
+   "start": 119.806,
+   "end": 120.208
+  },
+  {
+   "word": "seslendi",
+   "start": 120.208,
+   "end": 120.917
+  },
+  {
+   "word": "Bu",
+   "start": 121.208,
+   "end": 121.361
+  },
+  {
+   "word": "parlak",
+   "start": 121.361,
+   "end": 121.792
+  },
+  {
+   "word": "şey",
+   "start": 121.792,
+   "end": 122.014
+  },
+  {
+   "word": "senin",
+   "start": 122.014,
+   "end": 122.375
+  },
+  {
+   "word": "mi",
+   "start": 122.375,
+   "end": 122.583
+  },
+  {
+   "word": "Ben",
+   "start": 123.764,
+   "end": 124.042
+  },
+  {
+   "word": "onu",
+   "start": 124.069,
+   "end": 124.306
+  },
+  {
+   "word": "sahipsiz",
+   "start": 124.306,
+   "end": 124.986
+  },
+  {
+   "word": "sandım",
+   "start": 124.986,
+   "end": 125.514
+  },
+  {
+   "word": "Pıtır",
+   "start": 126.722,
+   "end": 127.111
+  },
+  {
+   "word": "zilin",
+   "start": 127.194,
+   "end": 127.583
+  },
+  {
+   "word": "dedesinden",
+   "start": 127.583,
+   "end": 128.292
+  },
+  {
+   "word": "kalan",
+   "start": 128.292,
+   "end": 128.653
+  },
+  {
+   "word": "bir",
+   "start": 128.653,
+   "end": 128.806
+  },
+  {
+   "word": "hatıra",
+   "start": 128.806,
+   "end": 129.222
+  },
+  {
+   "word": "olduğunu",
+   "start": 129.222,
+   "end": 129.708
+  },
+  {
+   "word": "anlattı",
+   "start": 129.708,
+   "end": 130.319
+  },
+  {
+   "word": "Sana",
+   "start": 131.514,
+   "end": 131.819
+  },
+  {
+   "word": "geri",
+   "start": 131.819,
+   "end": 132.069
+  },
+  {
+   "word": "veririm",
+   "start": 132.069,
+   "end": 132.542
+  },
+  {
+   "word": "dedi",
+   "start": 132.667,
+   "end": 132.972
+  },
+  {
+   "word": "Şakir",
+   "start": 132.972,
+   "end": 133.542
+  },
+  {
+   "word": "ama",
+   "start": 133.764,
+   "end": 134.0
+  },
+  {
+   "word": "önce",
+   "start": 134.0,
+   "end": 134.292
+  },
+  {
+   "word": "bana",
+   "start": 134.292,
+   "end": 134.542
+  },
+  {
+   "word": "bir",
+   "start": 134.542,
+   "end": 134.653
+  },
+  {
+   "word": "şarkı",
+   "start": 134.653,
+   "end": 135.042
+  },
+  {
+   "word": "söylemelisin",
+   "start": 135.042,
+   "end": 135.917
+  },
+  {
+   "word": "Pıtır",
+   "start": 137.042,
+   "end": 137.347
+  },
+  {
+   "word": "başını",
+   "start": 137.347,
+   "end": 137.75
+  },
+  {
+   "word": "salladı",
+   "start": 137.75,
+   "end": 138.347
+  },
+  {
+   "word": "ve",
+   "start": 138.361,
+   "end": 138.528
+  },
+  {
+   "word": "yağmur",
+   "start": 138.528,
+   "end": 138.944
+  },
+  {
+   "word": "şarkısını",
+   "start": 138.944,
+   "end": 139.569
+  },
+  {
+   "word": "söylemeye",
+   "start": 139.569,
+   "end": 140.111
+  },
+  {
+   "word": "başladı",
+   "start": 140.111,
+   "end": 140.694
+  },
+  {
+   "word": "Şarkı",
+   "start": 141.889,
+   "end": 142.347
+  },
+  {
+   "word": "o",
+   "start": 142.389,
+   "end": 142.528
+  },
+  {
+   "word": "kadar",
+   "start": 142.528,
+   "end": 142.917
+  },
+  {
+   "word": "güzeldi",
+   "start": 142.917,
+   "end": 143.431
+  },
+  {
+   "word": "ki",
+   "start": 143.444,
+   "end": 143.681
+  },
+  {
+   "word": "ağacın",
+   "start": 143.972,
+   "end": 144.306
+  },
+  {
+   "word": "dallarından",
+   "start": 144.306,
+   "end": 145.042
+  },
+  {
+   "word": "yedi",
+   "start": 145.042,
+   "end": 145.306
+  },
+  {
+   "word": "sincap",
+   "start": 145.306,
+   "end": 145.736
+  },
+  {
+   "word": "dinlemeye",
+   "start": 145.75,
+   "end": 146.236
+  },
+  {
+   "word": "geldi",
+   "start": 146.236,
+   "end": 146.75
+  },
+  {
+   "word": "Şakir",
+   "start": 148.056,
+   "end": 148.542
+  },
+  {
+   "word": "zili",
+   "start": 148.542,
+   "end": 148.806
+  },
+  {
+   "word": "gagasıyla",
+   "start": 148.806,
+   "end": 149.403
+  },
+  {
+   "word": "aldı",
+   "start": 149.417,
+   "end": 149.806
+  },
+  {
+   "word": "ve",
+   "start": 149.806,
+   "end": 149.958
+  },
+  {
+   "word": "yavaşça",
+   "start": 149.958,
+   "end": 150.486
+  },
+  {
+   "word": "aşağı",
+   "start": 150.486,
+   "end": 150.917
+  },
+  {
+   "word": "bıraktı",
+   "start": 150.917,
+   "end": 151.458
+  },
+  {
+   "word": "zil",
+   "start": 151.736,
+   "end": 152.042
+  },
+  {
+   "word": "yumuşak",
+   "start": 152.042,
+   "end": 152.486
+  },
+  {
+   "word": "çimenlerin",
+   "start": 152.5,
+   "end": 153.083
+  },
+  {
+   "word": "üstüne",
+   "start": 153.111,
+   "end": 153.472
+  },
+  {
+   "word": "düştü",
+   "start": 153.472,
+   "end": 153.958
+  },
+  {
+   "word": "Pıtır",
+   "start": 155.097,
+   "end": 155.403
+  },
+  {
+   "word": "eğilip",
+   "start": 155.403,
+   "end": 155.792
+  },
+  {
+   "word": "zili",
+   "start": 155.806,
+   "end": 156.069
+  },
+  {
+   "word": "gagasıyla",
+   "start": 156.069,
+   "end": 156.653
+  },
+  {
+   "word": "yerden",
+   "start": 156.653,
+   "end": 157.097
+  },
+  {
+   "word": "aldı",
+   "start": 157.111,
+   "end": 157.5
+  },
+  {
+   "word": "zil",
+   "start": 157.75,
+   "end": 158.056
+  },
+  {
+   "word": "hâlâ",
+   "start": 158.056,
+   "end": 158.486
+  },
+  {
+   "word": "ışıl",
+   "start": 158.569,
+   "end": 158.875
+  },
+  {
+   "word": "ışıl",
+   "start": 158.875,
+   "end": 159.139
+  },
+  {
+   "word": "parlıyordu",
+   "start": 159.139,
+   "end": 159.944
+  },
+  {
+   "word": "Akşam",
+   "start": 161.153,
+   "end": 161.625
+  },
+  {
+   "word": "olmadan",
+   "start": 161.639,
+   "end": 162.153
+  },
+  {
+   "word": "yuvasına",
+   "start": 162.153,
+   "end": 162.681
+  },
+  {
+   "word": "döndü",
+   "start": 162.681,
+   "end": 163.139
+  },
+  {
+   "word": "Zili",
+   "start": 164.306,
+   "end": 164.639
+  },
+  {
+   "word": "bu",
+   "start": 164.639,
+   "end": 164.764
+  },
+  {
+   "word": "kez",
+   "start": 164.764,
+   "end": 165.069
+  },
+  {
+   "word": "kapıya",
+   "start": 165.069,
+   "end": 165.5
+  },
+  {
+   "word": "kırmızı",
+   "start": 165.653,
+   "end": 166.139
+  },
+  {
+   "word": "bir",
+   "start": 166.139,
+   "end": 166.25
+  },
+  {
+   "word": "kurdeleyle",
+   "start": 166.264,
+   "end": 166.972
+  },
+  {
+   "word": "iki",
+   "start": 166.986,
+   "end": 167.222
+  },
+  {
+   "word": "kat",
+   "start": 167.222,
+   "end": 167.458
+  },
+  {
+   "word": "bağladı",
+   "start": 167.458,
+   "end": 168.014
+  },
+  {
+   "word": "Rüzgâr",
+   "start": 169.208,
+   "end": 169.722
+  },
+  {
+   "word": "estiğinde",
+   "start": 169.722,
+   "end": 170.333
+  },
+  {
+   "word": "zil",
+   "start": 170.333,
+   "end": 170.639
+  },
+  {
+   "word": "yine",
+   "start": 170.639,
+   "end": 170.903
+  },
+  {
+   "word": "çınladı",
+   "start": 170.917,
+   "end": 171.528
+  },
+  {
+   "word": "Pıtır",
+   "start": 172.736,
+   "end": 173.028
+  },
+  {
+   "word": "sevinçle",
+   "start": 173.028,
+   "end": 173.611
+  },
+  {
+   "word": "kendi",
+   "start": 173.625,
+   "end": 173.958
+  },
+  {
+   "word": "etrafında",
+   "start": 173.958,
+   "end": 174.625
+  },
+  {
+   "word": "döndü",
+   "start": 174.625,
+   "end": 175.083
+  },
+  {
+   "word": "gökyüzü",
+   "start": 175.333,
+   "end": 175.889
+  },
+  {
+   "word": "turuncu",
+   "start": 175.889,
+   "end": 176.375
+  },
+  {
+   "word": "ve",
+   "start": 176.389,
+   "end": 176.542
+  },
+  {
+   "word": "pembeye",
+   "start": 176.556,
+   "end": 177.014
+  },
+  {
+   "word": "boyanmıştı",
+   "start": 177.014,
+   "end": 177.792
+  },
+  {
+   "word": "O",
+   "start": 178.958,
+   "end": 179.028
+  },
+  {
+   "word": "gece",
+   "start": 179.083,
+   "end": 179.403
+  },
+  {
+   "word": "Pıtır",
+   "start": 179.417,
+   "end": 179.833
+  },
+  {
+   "word": "gümüş",
+   "start": 179.917,
+   "end": 180.306
+  },
+  {
+   "word": "zilin",
+   "start": 180.306,
+   "end": 180.653
+  },
+  {
+   "word": "sesiyle",
+   "start": 180.653,
+   "end": 181.194
+  },
+  {
+   "word": "huzur",
+   "start": 181.194,
+   "end": 181.542
+  },
+  {
+   "word": "içinde",
+   "start": 181.542,
+   "end": 181.958
+  },
+  {
+   "word": "uyudu",
+   "start": 181.958,
+   "end": 182.458
+  }
+ ]
+}
