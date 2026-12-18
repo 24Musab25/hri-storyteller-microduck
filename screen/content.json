@@ -1,0 +1,73 @@
+{
+ "_not": "Ekranda görünen bütün metinler burada. TASLAK: onam, demografik seçenekler ve Godspeed çevirileri ekipçe kontrol edilmeli. Metni değiştirmek için yalnızca bu dosyayı düzenleyin. Deney başladıktan sonra DEĞİŞTİRMEYİN (id'ler cevap dosyasına yazılıyor).",
+ "texts": {
+  "consent_title": "Bilgilendirilmiş onam",
+  "consent_body": [
+   "Bu çalışma, bir robotla hikâye anlatımı üzerine yapılan bir ders projesidir.",
+   "Oturum yaklaşık 18 dakika sürer. İki kısa hikâye videosu izleyecek, her videodan sonra birkaç soruyu yanıtlayacaksınız.",
+   "Oturum boyunca ekranın üstündeki kamera, başınızın ve gözlerinizin ekrana dönük olup olmadığını ölçer. Görüntünüz kaydedilmez, yalnızca sayısal değerler saklanır.",
+   "Yanıtlarınız adınızla değil, size verilen bir kodla (örneğin P01) saklanır ve yalnızca bu proje için kullanılır.",
+   "Katılım gönüllüdür. İstediğiniz an, gerekçe göstermeden çalışmadan ayrılabilirsiniz. Bunun için deneyciye söylemeniz yeterlidir.",
+   "Sorunuz varsa şimdi deneyciye sorabilirsiniz."
+  ],
+  "consent_checkbox": "Yukarıdaki bilgileri okudum ve çalışmaya katılmayı kabul ediyorum.",
+  "demographics_title": "Sizi biraz tanıyalım",
+  "calibration_title": "Hazırlık",
+  "calibration_body": [
+   "Şimdi kısa bir video izleyeceksiniz. Lütfen rahatça oturun ve ekrana bakın.",
+   "Ses çok yüksek ya da çok alçaksa deneyciye söyleyin."
+  ],
+  "story_titles": ["Birinci hikâye", "İkinci hikâye"],
+  "story_body": [
+   "Şimdi bir hikâye izleyeceksiniz. Video yaklaşık 3 dakika sürer.",
+   "Hazır olduğunuzda başlatın."
+  ],
+  "quiz_title": "Hikâyeyle ilgili sorular",
+  "quiz_body": [
+   "Şimdi az önce dinlediğiniz hikâyeyle ilgili 10 soru göreceksiniz.",
+   "Her sorunun tek bir doğru cevabı var. Emin değilseniz size en doğru gelen seçeneği işaretleyin."
+  ],
+  "survey_title": "Robot hakkında",
+  "survey_body": "Az önceki videoda gördüğünüz, hikâyenin kahramanı olan robotu düşünün. Her satırda, robotu size göre en iyi anlatan noktayı işaretleyin.",
+  "break_title": "Kısa mola",
+  "break_body": ["Biraz dinlenin. Bir dakika sonra ikinci hikâyeye geçeceğiz."],
+  "preference_title": "Son sorular",
+  "preference_q": "Hangi hikâye anlatımını daha çok beğendiniz?",
+  "preference_options": ["Birinci hikâyeyi", "İkinci hikâyeyi", "İkisini aynı derecede beğendim"],
+  "comment_q": "Neden? Eklemek istediğiniz başka bir şey var mı? (isteğe bağlı)",
+  "debrief_body": [
+   "Katılımınız için teşekkür ederiz.",
+   "Bu çalışmada robotun hikâye sırasında yaptığı hareketlerin, dinleyicinin dikkatini ve hikâyeyi hatırlamasını etkileyip etkilemediğini inceliyoruz. İzlediğiniz iki videodan birinde robot hikâyeye uygun hareketler yaptı, diğerinde yerinde durdu.",
+   "Sonuçları etkilememesi için lütfen çalışmanın amacını henüz katılmamış kişilerle paylaşmayın.",
+   "Sorunuz varsa sorabilirsiniz."
+  ],
+  "end_title": "Teşekkürler!",
+  "end_body": ["Çalışma tamamlandı, deneyciye haber verebilirsiniz."]
+ },
+ "demographics": [
+  {"id": "age", "q": "Yaş aralığınız", "options": ["18–21", "22–25", "26–30", "31 ve üzeri"]},
+  {"id": "gender", "q": "Cinsiyetiniz", "options": ["Kadın", "Erkek", "Diğer", "Belirtmek istemiyorum"]},
+  {"id": "education", "q": "Eğitim durumunuz", "options": ["Lise", "Lisans öğrencisi", "Lisans mezunu", "Yüksek lisans / doktora"]},
+  {"id": "robot_experience", "q": "Robotlarla ne kadar deneyiminiz var?", "options": ["Hiç yok", "Az (yalnızca videolarda gördüm)", "Orta (birkaç kez etkileşimde bulundum)", "Çok (robotlarla çalışıyorum)"]}
+ ],
+ "godspeed": {
+  "_not": "Godspeed canlılık (6) ve sevimlilik (5), 5'li ölçek: sol = 1, sağ = 5. Türkçe karşılıklar TASLAK.",
+  "items": [
+   {"id": "animacy_1", "scale": "animacy", "en": "Dead - Alive", "left": "Ölü", "right": "Canlı"},
+   {"id": "animacy_2", "scale": "animacy", "en": "Stagnant - Lively", "left": "Durgun", "right": "Hayat dolu"},
+   {"id": "animacy_3", "scale": "animacy", "en": "Mechanical - Organic", "left": "Mekanik", "right": "Organik"},
+   {"id": "animacy_4", "scale": "animacy", "en": "Artificial - Lifelike", "left": "Yapay", "right": "Gerçekçi"},
+   {"id": "animacy_5", "scale": "animacy", "en": "Inert - Interactive", "left": "Tepkisiz", "right": "Etkileşimli"},
+   {"id": "animacy_6", "scale": "animacy", "en": "Apathetic - Responsive", "left": "İlgisiz", "right": "Duyarlı"},
+   {"id": "likeability_1", "scale": "likeability", "en": "Dislike - Like", "left": "Sevmedim", "right": "Sevdim"},
+   {"id": "likeability_2", "scale": "likeability", "en": "Unfriendly - Friendly", "left": "Düşmanca", "right": "Dostça"},
+   {"id": "likeability_3", "scale": "likeability", "en": "Unkind - Kind", "left": "Kaba", "right": "Nazik"},
+   {"id": "likeability_4", "scale": "likeability", "en": "Unpleasant - Pleasant", "left": "Hoş değil", "right": "Hoş"},
+   {"id": "likeability_5", "scale": "likeability", "en": "Awful - Nice", "left": "Berbat", "right": "Güzel"}
+  ]
+ },
+ "control": {
+  "movement": {"id": "movement", "q": "Robot hikâye boyunca ne kadar hareket etti?", "left": "Hiç", "right": "Çok"},
+  "fit": {"id": "fit", "q": "Robotun hareketleri anlatılanla uyumlu muydu?", "left": "Hiç uyumlu değildi", "right": "Tamamen uyumluydu"}
+ }
+}
