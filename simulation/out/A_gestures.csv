@@ -1,0 +1,18 @@
+jest_adi,robot,sahne,baslangic_sn,bitis_sn,tetikleyici_kelime,tetikleyici_sn,pencere_basi,pencere_sonu
+giris,pitir,S1,0.000,7.500,(video basi),0.000,-1.000,3.000
+yukari_bakma,pitir,S1,16.325,19.325,derin bir nefes,16.625,15.325,19.325
+etrafa_bakma,pitir,S1,32.756,36.356,etrafına bakındı,33.056,31.756,35.756
+yere_bakma,pitir,S1,47.617,50.617,yere baktı,47.917,46.617,50.617
+bas_sallama,pitir,S1,60.478,62.678,Merakına yenildi,60.778,59.478,63.478
+sahne_gecisi_S2,dunya,S2,63.833,65.233,"Yol, eski değirmenin",63.833,,
+selam_arkadas,pitir,S2,73.881,77.081,arkadaşına dönüp eğildi,74.181,72.881,76.881
+bak_ve_salla,friend,S2,75.581,78.581,arkadaşına dönüp eğildi,74.181,,
+yukari_bakma,pitir,S2,94.839,97.839,yukarı baktı,95.139,93.839,97.839
+nesne_fall,dunya,S2,102.189,102.189,çarpıp çimlere,102.189,,
+yerden_alma,pitir,S2,109.353,112.953,eğilip zili,109.653,108.353,112.353
+bas_sallama,pitir,S2,125.006,127.206,başını salladı,125.306,124.006,128.006
+sahne_gecisi_S3,dunya,S3,128.347,129.747,Akşamüstü göl kıyısına,128.347,,
+yemek,pitir,S3,134.894,145.894,oturdu,135.194,133.894,137.894
+bak_ve_salla,friend,S3,139.694,142.694,oturdu,135.194,,
+yukari_bakma,pitir,S3,155.658,158.658,yukarı baktı,155.958,154.658,158.658
+heyecan,pitir,S3,169.672,172.072,heyecanla kıpırdandı,169.972,168.672,172.672

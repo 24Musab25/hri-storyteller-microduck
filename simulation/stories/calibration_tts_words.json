@@ -1,0 +1,70 @@
+{
+ "source": "edge-tts tr-TR-EmelNeural rate=-10%",
+ "words": [
+  {
+   "word": "Merhaba",
+   "start": 0.106,
+   "end": 0.744
+  },
+  {
+   "word": "Şimdi",
+   "start": 1.917,
+   "end": 2.333
+  },
+  {
+   "word": "ses",
+   "start": 2.333,
+   "end": 2.597
+  },
+  {
+   "word": "seviyesini",
+   "start": 2.597,
+   "end": 3.292
+  },
+  {
+   "word": "ayarlayabilirsiniz",
+   "start": 3.292,
+   "end": 4.611
+  },
+  {
+   "word": "Lütfen",
+   "start": 5.833,
+   "end": 6.375
+  },
+  {
+   "word": "bu",
+   "start": 6.375,
+   "end": 6.514
+  },
+  {
+   "word": "sesi",
+   "start": 6.514,
+   "end": 6.986
+  },
+  {
+   "word": "rahatça",
+   "start": 7.153,
+   "end": 7.625
+  },
+  {
+   "word": "duyabileceğiniz",
+   "start": 7.625,
+   "end": 8.514
+  },
+  {
+   "word": "bir",
+   "start": 8.514,
+   "end": 8.625
+  },
+  {
+   "word": "seviyeye",
+   "start": 8.625,
+   "end": 9.125
+  },
+  {
+   "word": "getirin",
+   "start": 9.125,
+   "end": 9.667
+  }
+ ]
+}

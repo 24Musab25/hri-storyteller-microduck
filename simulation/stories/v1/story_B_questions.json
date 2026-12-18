@@ -1,0 +1,125 @@
+{
+ "_info": "Soru kaynagi. anchor: cevabin gectigi ifade (metinde birebir). tip: amaclanan tur (hareket / hareketsiz). make_questions.py zamani ve gercek turu kelime zamanlarindan hesaplar.",
+ "questions": [
+  {
+   "q": "Fındık etrafına bakındığında solunda ne vardı?",
+   "options": [
+    "Dikenli böğürtlenler",
+    "Çam kozalakları",
+    "Bir köprü",
+    "Bir ceviz ağacı"
+   ],
+   "answer": 0,
+   "anchor": "dikenli böğürtlenler",
+   "tip": "hareket"
+  },
+  {
+   "q": "Fındık'ın öne eğilerek selamladığı kirpinin adı neydi?",
+   "options": [
+    "Koca Diken",
+    "Bilge Diken",
+    "Bilge Pati",
+    "Yaşlı Dikenli"
+   ],
+   "answer": 1,
+   "anchor": "Bilge Diken adlı",
+   "tip": "hareket"
+  },
+  {
+   "q": "Fındık yere baktığında kumda nasıl izler gördü?",
+   "options": [
+    "İki parmaklı",
+    "Üç parmaklı",
+    "Dört parmaklı",
+    "Beş parmaklı"
+   ],
+   "answer": 2,
+   "anchor": "dört parmaklı",
+   "tip": "hareket"
+  },
+  {
+   "q": "Fındık bakır feneri ağacın neresinde gördü?",
+   "options": [
+    "En yüksek dalda",
+    "Kökünün dibinde",
+    "Bir kuş yuvasında",
+    "Büyük bir kovukta"
+   ],
+   "answer": 3,
+   "anchor": "büyük bir kovukta",
+   "tip": "hareket"
+  },
+  {
+   "q": "Fındık, Rıfkı'ya ne hakkında bir bilmece sordu?",
+   "options": [
+    "Ay",
+    "Güneş",
+    "Yıldızlar",
+    "Yağmur"
+   ],
+   "answer": 0,
+   "anchor": "ay hakkında",
+   "tip": "hareket"
+  },
+  {
+   "q": "Fındık'ın tüyleri ne renkti?",
+   "options": [
+    "Limon sarısı",
+    "Kahverengi",
+    "Beyaz",
+    "Gri"
+   ],
+   "answer": 1,
+   "anchor": "kahverengiydi",
+   "tip": "hareketsiz"
+  },
+  {
+   "q": "Fındık fenerin kaybolduğunu hangi gün fark etti?",
+   "options": [
+    "Pazartesi",
+    "Pazar",
+    "Cuma",
+    "Salı"
+   ],
+   "answer": 2,
+   "anchor": "cuma",
+   "tip": "hareketsiz"
+  },
+  {
+   "q": "Yaşlı kirpi kaç bahar görmüştü?",
+   "options": [
+    "Yüz yirmi",
+    "Yüz",
+    "Elli",
+    "Doksan dokuz"
+   ],
+   "answer": 3,
+   "anchor": "doksan dokuz bahar",
+   "tip": "hareketsiz"
+  },
+  {
+   "q": "Kedi Duman'ın kaç kardeşi vardı?",
+   "options": [
+    "Üç",
+    "Dört",
+    "İki",
+    "Beş"
+   ],
+   "answer": 0,
+   "anchor": "üç kardeşi",
+   "tip": "hareketsiz"
+  },
+  {
+   "q": "Bilmeceyi dinlemeye kaç baykuş geldi?",
+   "options": [
+    "Yedi",
+    "Altı",
+    "Beş",
+    "Sekiz"
+   ],
+   "answer": 1,
+   "anchor": "altı baykuş",
+   "tip": "hareketsiz"
+  }
+ ]
+}

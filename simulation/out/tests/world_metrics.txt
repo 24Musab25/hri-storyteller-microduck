@@ -1,0 +1,5 @@
+giris          maxtilt pitir=5, friend=0 deg | end err pos 3.3 cm yaw -1.5 deg | mouth min z 195 mm at [-0.186, 0.027, 0.195] | pecks [] | obj hang
+yemek          maxtilt pitir=8, friend=1 deg | end err pos 2.4 cm yaw -5.6 deg | mouth min z 116 mm at [0.001, -9.994, 0.116] | pecks [[0.002, -9.995, 0.121], [0.002, -9.995, 0.12], [0.002, -9.995, 0.12]] | obj hang
+donme          maxtilt pitir=7, friend=0 deg | end err pos 3.1 cm yaw -5.0 deg | mouth min z 210 mm at [0.105, 9.98, 0.21] | pecks [] | obj hang
+kesme          maxtilt pitir=5, friend=0 deg | end err pos 0.1 cm yaw +1.1 deg | mouth min z 195 mm at [-0.186, 0.027, 0.195] | pecks [] | obj hang
+yemek          maxtilt pitir=8, friend=1 deg | end err pos 6.6 cm yaw -1.4 deg | mouth min z 100 mm at [-0.002, -9.988, 0.1] | pecks [[0.001, -9.991, 0.109], [0.001, -9.991, 0.109], [-0.0, -9.99, 0.106], [0.0, -9.991, 0.107]] | obj hang

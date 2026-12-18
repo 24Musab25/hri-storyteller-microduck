@@ -1,0 +1,125 @@
+{
+ "_info": "Soru kaynagi. anchor: cevabin gectigi ifade (metinde birebir). tip: amaclanan tur (hareket / hareketsiz). make_questions.py zamani ve gercek turu kelime zamanlarindan hesaplar.",
+ "questions": [
+  {
+   "q": "Pıtır etrafına bakındığında solunda ne vardı?",
+   "options": [
+    "Yaşlı bir söğüt",
+    "Uzun sazlar",
+    "Bir değirmen",
+    "Bir kestane ağacı"
+   ],
+   "answer": 0,
+   "anchor": "yaşlı bir söğüt",
+   "tip": "hareket"
+  },
+  {
+   "q": "Pıtır'ın öne eğilerek selamladığı kurbağanın adı neydi?",
+   "options": [
+    "Yeşil Pati",
+    "Kara Bıyık",
+    "Koca Göz",
+    "Bay Vırak"
+   ],
+   "answer": 1,
+   "anchor": "Kara Bıyık adlı",
+   "tip": "hareket"
+  },
+  {
+   "q": "Pıtır yere baktığında çamurda nasıl izler gördü?",
+   "options": [
+    "İki parmaklı",
+    "Dört parmaklı",
+    "Üç parmaklı",
+    "Beş parmaklı"
+   ],
+   "answer": 2,
+   "anchor": "üç parmaklı",
+   "tip": "hareket"
+  },
+  {
+   "q": "Pıtır gümüş zili ağacın neresinde gördü?",
+   "options": [
+    "Bir kovukta",
+    "Kökünün dibinde",
+    "Bir kuş yuvasında",
+    "En yüksek dalda"
+   ],
+   "answer": 3,
+   "anchor": "en yüksek dalda",
+   "tip": "hareket"
+  },
+  {
+   "q": "Pıtır, Şakir'e hangi şarkıyı söyledi?",
+   "options": [
+    "Yağmur şarkısını",
+    "Rüzgâr şarkısını",
+    "Güneş şarkısını",
+    "Bir ninniyi"
+   ],
+   "answer": 0,
+   "anchor": "yağmur şarkısını",
+   "tip": "hareket"
+  },
+  {
+   "q": "Pıtır'ın tüyleri ne renkti?",
+   "options": [
+    "Kahverengi",
+    "Limon sarısı",
+    "Beyaz",
+    "Turuncu"
+   ],
+   "answer": 1,
+   "anchor": "limon sarısıydı",
+   "tip": "hareketsiz"
+  },
+  {
+   "q": "Pıtır zilin kaybolduğunu hangi gün fark etti?",
+   "options": [
+    "Cuma",
+    "Pazar",
+    "Pazartesi",
+    "Salı"
+   ],
+   "answer": 2,
+   "anchor": "pazartesi",
+   "tip": "hareketsiz"
+  },
+  {
+   "q": "Yaşlı kurbağa kaç kış görmüştü?",
+   "options": [
+    "Doksan dokuz",
+    "Yüz",
+    "İki yüz",
+    "Yüz yirmi"
+   ],
+   "answer": 3,
+   "anchor": "yüz yirmi kış",
+   "tip": "hareketsiz"
+  },
+  {
+   "q": "Tavşan Pamuk'un kaç kardeşi vardı?",
+   "options": [
+    "Dört",
+    "Üç",
+    "İki",
+    "Beş"
+   ],
+   "answer": 0,
+   "anchor": "dört kardeşi",
+   "tip": "hareketsiz"
+  },
+  {
+   "q": "Şarkıyı dinlemeye kaç sincap geldi?",
+   "options": [
+    "Altı",
+    "Yedi",
+    "Beş",
+    "Sekiz"
+   ],
+   "answer": 1,
+   "anchor": "yedi sincap",
+   "tip": "hareketsiz"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+<mujoco model="story_scene">
+    <!-- Storybook scene for the HRI storytelling videos. A COPY of
+         src/mjlab_microduck/robot/microduck/scene_allcollisions.xml (velstand was
+         trained on the allcollisions robot); the original is untouched.
+         The robot file is included from its original location; the compiler line
+         AFTER the include re-points meshdir there (meshdir is resolved relative to
+         this file, the last compiler setting wins). -->
+    <include file="../src/mjlab_microduck/robot/microduck/robot_allcollisions.xml" />
+    <compiler meshdir="../src/mjlab_microduck/robot/microduck/assets" />
+
+    <visual>
+        <headlight diffuse="0.35 0.33 0.30" ambient="0.42 0.40 0.36" specular="0 0 0" />
+        <rgba haze="0.98 0.93 0.82 1" />
+        <map haze="0.6" znear="0.01" />
+        <quality shadowsize="4096" offsamples="8" />
+        <global offwidth="1280" offheight="720" fovy="40" />
+    </visual>
+
+    <asset>
+        <!-- soft warm sky: light blue overhead -> cream at the horizon -->
+        <texture type="skybox" builtin="gradient" rgb1="0.60 0.78 0.93" rgb2="1.0 0.94 0.82"
+            width="512" height="3072" />
+        <!-- flat soft grass, a barely-visible speckle so the floor reads as ground -->
+        <texture type="2d" name="grass" builtin="flat" mark="random" random="0.03"
+            rgb1="0.62 0.77 0.47" markrgb="0.58 0.72 0.43" width="512" height="512" />
+        <material name="grass" texture="grass" texuniform="true" texrepeat="6 6"
+            reflectance="0" specular="0" shininess="0" />
+        <material name="bark" rgba="0.62 0.48 0.36 1" specular="0" emission="0.1" />
+        <material name="leaf" rgba="0.58 0.76 0.50 1" specular="0" emission="0.15" />
+        <material name="leaf2" rgba="0.64 0.80 0.54 1" specular="0" emission="0.15" />
+        <material name="hill" rgba="0.66 0.79 0.56 1" specular="0" emission="0.1" />
+    </asset>
+
+    <worldbody>
+        <!-- warm key light (spot, aimed at the robot so its shadow map is sharp
+             enough; bulbradius softens the edge), soft fill from above, high ambient
+             (headlight) so the shadow stays faint. -->
+        <light name="key" pos="1.2 -1.1 1.9" dir="-0.45 0.42 -0.79" directional="false"
+            cutoff="25" exponent="1" diffuse="0.55 0.50 0.42" specular="0 0 0"
+            castshadow="true" bulbradius="0.25" attenuation="1 0 0" />
+        <light name="fill" pos="0 0 3" dir="0 0 -1" directional="true"
+            diffuse="0.22 0.22 0.24" specular="0 0 0" castshadow="false" />
+
+        <geom name="floor" size="0 0 0.05" pos="0 0 0" type="plane" material="grass" />
+
+        <!-- fixed camera: 20 deg off the robot's front axis (robot faces +x), robot
+             large and centred. The target body is static, so the camera never moves
+             (identical in every condition). -->
+        <body name="cam_target" pos="0 0 0.125" />
+        <camera name="story_cam" mode="targetbody" target="cam_target" pos="0.50 -0.18 0.175" fovy="40" />
+
+        <!-- distant decor: simple primitives, no collisions, placed by viewing angle
+             so nothing sits behind the robot's silhouette (it occupies the centre). -->
+        <geom name="tree1_trunk" type="cylinder" size="0.07 0.45" pos="-2.7 2.8 0.45" material="bark" contype="0" conaffinity="0" />
+        <geom name="tree1_top" type="sphere" size="0.55" pos="-2.7 2.8 1.15" material="leaf" contype="0" conaffinity="0" />
+        <geom name="tree1_top2" type="sphere" size="0.38" pos="-2.5 3.1 1.45" material="leaf2" contype="0" conaffinity="0" />
+        <geom name="tree2_trunk" type="cylinder" size="0.06 0.40" pos="-4.8 -0.9 0.40" material="bark" contype="0" conaffinity="0" />
+        <geom name="tree2_top" type="sphere" size="0.48" pos="-4.8 -0.9 1.05" material="leaf2" contype="0" conaffinity="0" />
+        <geom name="bush1" type="ellipsoid" size="0.35 0.30 0.20" pos="-1.95 1.3 0.08" material="leaf" contype="0" conaffinity="0" />
+        <geom name="bush2" type="ellipsoid" size="0.28 0.25 0.16" pos="-2.25 -1.05 0.06" material="leaf2" contype="0" conaffinity="0" />
+        <geom name="hill1" type="ellipsoid" size="4.0 6.0 0.8" pos="-10.0 2.0 -0.25" material="hill" contype="0" conaffinity="0" />
+        <geom name="hill2" type="ellipsoid" size="3.5 5.0 0.6" pos="-9.0 -5.0 -0.25" material="hill" contype="0" conaffinity="0" />
+    </worldbody>
+</mujoco>

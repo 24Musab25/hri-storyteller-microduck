@@ -1,0 +1,125 @@
+{
+ "_info": "Soru kaynagi (v2). anchor: cevabin gectigi ifade (metinde birebir). tip: amaclanan tur (hareket / hareketsiz). make_questions.py zamani ve gercek turu kelime zamanlarindan hesaplar. Cevaplar sahnede GORUNMEZ (sayilar, isimler, tatlar, gunler).",
+ "questions": [
+  {
+   "q": "Kirpi Dede'ye göre dün gece kaç balık dans etmişti?",
+   "options": [
+    "İki",
+    "Üç",
+    "Dört",
+    "Bir"
+   ],
+   "answer": 0,
+   "anchor": "iki balığın",
+   "tip": "hareketsiz"
+  },
+  {
+   "q": "Fındık etrafına bakındığında kaç serçe gördü?",
+   "options": [
+    "Beş",
+    "Yedi",
+    "Dokuz",
+    "Üç"
+   ],
+   "answer": 1,
+   "anchor": "yedi serçe",
+   "tip": "hareket"
+  },
+  {
+   "q": "Fındık'ın kumda gördüğü izler kaç parmaklıydı?",
+   "options": [
+    "Üç",
+    "İki",
+    "Dört",
+    "Altı"
+   ],
+   "answer": 2,
+   "anchor": "dört parmaklı",
+   "tip": "hareket"
+  },
+  {
+   "q": "Duman, Fındık'a ne getirmişti?",
+   "options": [
+    "Mavi bir düğme",
+    "Yeşil bir boncuk",
+    "Pembe bir çiçek",
+    "Gri bir tüy"
+   ],
+   "answer": 0,
+   "anchor": "mavi bir düğme",
+   "tip": "hareket"
+  },
+  {
+   "q": "Duman'ın kaç kardeşi vardı?",
+   "options": [
+    "Beş",
+    "İki",
+    "Dört",
+    "Üç"
+   ],
+   "answer": 3,
+   "anchor": "üç kardeşiyle",
+   "tip": "hareketsiz"
+  },
+  {
+   "q": "Fenerin üstünde ne yazıyordu?",
+   "options": [
+    "Bir yıldız masalı",
+    "Bir ay bilmecesi",
+    "Bir güneş şiiri",
+    "Bir orman şarkısı"
+   ],
+   "answer": 1,
+   "anchor": "ay bilmecesi",
+   "tip": "hareketsiz"
+  },
+  {
+   "q": "Fındık piknikte ne yedi?",
+   "options": [
+    "Susamlı simit",
+    "Kayısılı turta",
+    "Cevizli çörek",
+    "Muzlu kurabiye"
+   ],
+   "answer": 2,
+   "anchor": "cevizli çöreğini",
+   "tip": "hareket"
+  },
+  {
+   "q": "Duman pikniğe ne getirmişti?",
+   "options": [
+    "Fıstıklı kek",
+    "Vişneli kek",
+    "Tarçınlı kek",
+    "Bademli kek"
+   ],
+   "answer": 0,
+   "anchor": "fıstıklı kek",
+   "tip": "hareketsiz"
+  },
+  {
+   "q": "Güneş batarken gökyüzünde kaç turna vardı?",
+   "options": [
+    "Altı",
+    "On",
+    "Sekiz",
+    "Dört"
+   ],
+   "answer": 2,
+   "anchor": "sekiz turna",
+   "tip": "hareket"
+  },
+  {
+   "q": "İki arkadaş bir sonraki pikniği ne zaman yapacaktı?",
+   "options": [
+    "Salı akşamı",
+    "Pazar öğlesi",
+    "Perşembe sabahı",
+    "Cuma sabahı"
+   ],
+   "answer": 3,
+   "anchor": "cuma sabahı",
+   "tip": "hareketsiz"
+  }
+ ]
+}

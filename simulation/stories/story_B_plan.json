@@ -1,0 +1,92 @@
+{
+ "_info": "v2 plani. gestures: robot (pitir|friend), trigger (+occurrence) ya da at (video sn). Pitir jesti tetikleyici kelimeden lead_s once baslar; friend jestleri ve dunya olaylari icin offset (sn, tetikleyiciye gore). Pitir jestleri arasi >= min_gap_s. Hicbir jest sahne gecisini kesemez. world: cut (sahne gecisi, iki kosulda da) ve obj (nesne olayi, iki kosulda da). static kosulda sadece Pitir jestleri cikarilir.",
+ "lead_s": 0.3,
+ "min_gap_s": 6.0,
+ "first_set": "S1",
+ "story_object": "lantern",
+ "world": [
+  {
+   "kind": "cut",
+   "set": "S2",
+   "trigger": "Yol, eski değirmenin",
+   "offset": -1.5
+  },
+  {
+   "kind": "obj",
+   "state": "fall",
+   "trigger": "çarpıp çimlere",
+   "offset": -0.2
+  },
+  {
+   "kind": "cut",
+   "set": "S3",
+   "trigger": "Akşamüstü göl kıyısına",
+   "offset": -1.5
+  }
+ ],
+ "gestures": [
+  {
+   "gesture": "giris",
+   "at": 0.0,
+   "trigger": "(video basi)"
+  },
+  {
+   "gesture": "yukari_bakma",
+   "trigger": "derin bir nefes"
+  },
+  {
+   "gesture": "etrafa_bakma",
+   "trigger": "etrafına bakındı"
+  },
+  {
+   "gesture": "yere_bakma",
+   "trigger": "yere baktı"
+  },
+  {
+   "gesture": "bas_sallama",
+   "trigger": "Merakına yenildi"
+  },
+  {
+   "gesture": "selam_arkadas",
+   "trigger": "arkadaşına dönüp eğildi"
+  },
+  {
+   "gesture": "bak_ve_salla",
+   "robot": "friend",
+   "trigger": "arkadaşına dönüp eğildi",
+   "offset": 1.4
+  },
+  {
+   "gesture": "yukari_bakma",
+   "trigger": "yukarı baktı",
+   "occurrence": 1
+  },
+  {
+   "gesture": "yerden_alma",
+   "trigger": "eğilip feneri"
+  },
+  {
+   "gesture": "bas_sallama",
+   "trigger": "başını salladı"
+  },
+  {
+   "gesture": "yemek",
+   "trigger": "oturdu"
+  },
+  {
+   "gesture": "bak_ve_salla",
+   "robot": "friend",
+   "trigger": "oturdu",
+   "offset": 4.5
+  },
+  {
+   "gesture": "yukari_bakma",
+   "trigger": "yukarı baktı",
+   "occurrence": 2
+  },
+  {
+   "gesture": "heyecan",
+   "trigger": "heyecanla kıpırdandı"
+  }
+ ]
+}

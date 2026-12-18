@@ -1,0 +1,125 @@
+{
+ "_info": "Soru kaynagi (v2). anchor: cevabin gectigi ifade (metinde birebir). tip: amaclanan tur (hareket / hareketsiz). make_questions.py zamani ve gercek turu kelime zamanlarindan hesaplar. Cevaplar sahnede GORUNMEZ (sayilar, isimler, tatlar, gunler).",
+ "questions": [
+  {
+   "q": "Tosbağa Teyze'ye göre dün gece kaç kurbağa şarkı söylemişti?",
+   "options": [
+    "Bir",
+    "İki",
+    "Üç",
+    "Beş"
+   ],
+   "answer": 1,
+   "anchor": "iki kurbağanın",
+   "tip": "hareketsiz"
+  },
+  {
+   "q": "Pıtır etrafına bakındığında kaç sincap gördü?",
+   "options": [
+    "Dört",
+    "Beş",
+    "Altı",
+    "Sekiz"
+   ],
+   "answer": 2,
+   "anchor": "altı sincap",
+   "tip": "hareket"
+  },
+  {
+   "q": "Pıtır'ın çamurda gördüğü izler kaç parmaklıydı?",
+   "options": [
+    "Üç",
+    "İki",
+    "Dört",
+    "Beş"
+   ],
+   "answer": 0,
+   "anchor": "üç parmaklı",
+   "tip": "hareket"
+  },
+  {
+   "q": "Bulut, Pıtır'a ne getirmişti?",
+   "options": [
+    "Kırmızı bir yaprak",
+    "Beyaz bir taş",
+    "Mavi bir kurdele",
+    "Sarı bir tüy"
+   ],
+   "answer": 3,
+   "anchor": "sarı bir tüy",
+   "tip": "hareket"
+  },
+  {
+   "q": "Bulut'un kaç kardeşi vardı?",
+   "options": [
+    "İki",
+    "Dört",
+    "Üç",
+    "Altı"
+   ],
+   "answer": 1,
+   "anchor": "dört kardeşiyle",
+   "tip": "hareketsiz"
+  },
+  {
+   "q": "Zilin sesi Bulut'a hangi şarkıyı hatırlatıyordu?",
+   "options": [
+    "Rüzgâr şarkısını",
+    "Ninni şarkısını",
+    "Yağmur şarkısını",
+    "Kar şarkısını"
+   ],
+   "answer": 2,
+   "anchor": "yağmur şarkısına",
+   "tip": "hareketsiz"
+  },
+  {
+   "q": "Pıtır piknikte ne yedi?",
+   "options": [
+    "Ballı çörek",
+    "Peynirli poğaça",
+    "Elmalı turta",
+    "Fındıklı bisküvi"
+   ],
+   "answer": 0,
+   "anchor": "ballı çöreğini",
+   "tip": "hareket"
+  },
+  {
+   "q": "Bulut pikniğe ne getirmişti?",
+   "options": [
+    "Çikolatalı kek",
+    "Havuçlu kek",
+    "Limonlu kek",
+    "Üzümlü kek"
+   ],
+   "answer": 3,
+   "anchor": "üzümlü kek",
+   "tip": "hareketsiz"
+  },
+  {
+   "q": "Güneş batarken gökyüzünde kaç yaban kazı vardı?",
+   "options": [
+    "Yedi",
+    "Dokuz",
+    "On iki",
+    "Beş"
+   ],
+   "answer": 1,
+   "anchor": "dokuz yaban kazı",
+   "tip": "hareket"
+  },
+  {
+   "q": "İki arkadaş bir sonraki pikniği hangi gün yapacaktı?",
+   "options": [
+    "Cumartesi",
+    "Çarşamba",
+    "Pazartesi",
+    "Perşembe"
+   ],
+   "answer": 2,
+   "anchor": "pazartesi günü",
+   "tip": "hareketsiz"
+  }
+ ]
+}

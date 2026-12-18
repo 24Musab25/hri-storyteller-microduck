@@ -85,6 +85,27 @@ dosyalarından okur:
 
 `duck_action` dolu olan her satır jest sayılır; jest yoksa `""` yaz.
 
+## Simülasyon videoları (`simulation/`)
+
+Hikâye videoları MuJoCo simülasyonunda, Microduck'ın hazır politikalarıyla üretildi.
+Ayrıntılar ve yeniden üretme adımları: [`simulation/README.md`](simulation/README.md).
+
+**v2:** göl kıyısında üç set var: yuva (sabah), değirmen yolu (öğle) ve piknik (gün
+batımı). Setler arasında fade ile geçiliyor. S2 ve S3'te ikinci bir robot (arkadaş)
+sahnede. moving'de Pıtır sahneye yürüyerek girer, arkadaşına selam verir, düşen zili
+gagasıyla alır, piknikte oturup yer. static'te yerinde durur. Bunun dışında her şey iki
+koşulda aynıdır: setler, geçişler, zilin düşmesi, arkadaşın tepkileri, ses ve kare sayısı.
+
+- `simulation/out/`: `A_moving.mp4`, `A_static.mp4`, `B_moving.mp4`, `B_static.mp4`
+  (iki koşul kare kare aynı uzunlukta), `calibration.mp4` (~40 sn) ve dikkat dağılınca
+  gösterilecek kısa klipler `attention_*.mp4` (3,6 sn).
+- `simulation/out/A_gestures.csv`, `B_gestures.csv`: her olayın başlangıç/bitiş zamanı
+  ve sahnesi, videonun zaman çizgisine göre. `robot` sütunu:
+  - `pitir`: yalnız moving'de; hareket penceresi = başlangıç −1 sn … +3 sn.
+  - `friend` ve `dunya` (sahne geçişi, zil): iki videoda da.
+- `simulation/stories/`: hikâye metinleri, geçici TTS sesi, soru taslakları
+  (`story_X_questions.md`, 5 hareket anı + 5 hareketsiz an). İlk sürüm `stories/v1/` içinde.
+
 ## Git
 
 Herkes `main`'e, kendi klasörünü gönderir:

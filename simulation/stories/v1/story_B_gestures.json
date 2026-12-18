@@ -1,0 +1,47 @@
+{
+ "_info": "Tetikleyici ifade -> jest. Zamanlar kelime zamanlarindan hesaplanir: jest, ifadenin ilk kelimesinden lead_s once baslar. occurrence: ifade metinde birden fazla geciyorsa kacincisi (1'den baslar). Kural: bir jestin bitisi ile sonrakinin baslangici arasi >= min_gap_s.",
+ "lead_s": 0.3,
+ "min_gap_s": 6.0,
+ "gestures": [
+  {
+   "trigger": "etrafına bakındı",
+   "gesture": "etrafa_bakma",
+   "occurrence": 1
+  },
+  {
+   "trigger": "öne eğilip",
+   "gesture": "egilme",
+   "occurrence": 1
+  },
+  {
+   "trigger": "yere baktı",
+   "gesture": "yere_bakma",
+   "occurrence": 1
+  },
+  {
+   "trigger": "başını yana eğip",
+   "gesture": "kafa_egme",
+   "occurrence": 1
+  },
+  {
+   "trigger": "yukarı baktı",
+   "gesture": "yukari_bakma",
+   "occurrence": 1
+  },
+  {
+   "trigger": "başını salladı",
+   "gesture": "bas_sallama",
+   "occurrence": 1
+  },
+  {
+   "trigger": "eğilip feneri",
+   "gesture": "yerden_alma",
+   "occurrence": 1
+  },
+  {
+   "trigger": "kendi etrafında döndü",
+   "gesture": "donme",
+   "occurrence": 1
+  }
+ ]
+}

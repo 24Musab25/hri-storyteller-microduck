@@ -1,0 +1,175 @@
+:root {
+  --bg: #f6f5f1;
+  --ink: #1d1d1b;
+  --muted: #5d5c57;
+  --line: #d9d7cf;
+  --accent: #2a62b8;
+  --warn: #b86b00;
+  --bad: #b3261e;
+  --ok: #2e7d32;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 20px/1.5 "Segoe UI", system-ui, sans-serif;
+}
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+.panel {
+  width: min(820px, 100%);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 36px 44px;
+}
+
+.panel.experimenter {
+  border: 2px dashed var(--warn);
+  font-size: 17px;
+}
+
+.badge {
+  display: inline-block;
+  background: var(--warn);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 2px 10px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+h1 { font-size: 30px; font-weight: 600; margin: 0 0 18px; }
+h2 { font-size: 21px; font-weight: 600; margin: 28px 0 10px; }
+p { margin: 0 0 14px; }
+
+.question { font-size: 24px; font-weight: 500; margin-bottom: 20px; }
+.progress { color: var(--muted); font-size: 16px; margin-bottom: 6px; }
+
+.actions { margin-top: 28px; display: flex; gap: 12px; justify-content: flex-end; }
+
+button {
+  font: inherit;
+  padding: 12px 28px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: #fff;
+  cursor: pointer;
+}
+button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+button:disabled { opacity: 0.45; cursor: default; }
+
+.error { color: var(--bad); min-height: 1.5em; margin: 12px 0 0; }
+
+/* Multiple choice */
+.choices { display: flex; flex-direction: column; gap: 10px; }
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.choice:hover { border-color: var(--accent); }
+.choice:has(input:checked) { border-color: var(--accent); background: #eef3fb; }
+.choice input { width: 20px; height: 20px; margin: 0; }
+
+.field { margin-bottom: 22px; }
+.field > .label { font-weight: 600; margin-bottom: 8px; }
+
+/* 5-point scales */
+.scale {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+.scale .left { text-align: right; }
+.scale .points { display: flex; gap: 6px; }
+.scale .point {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 14px;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 2px 8px;
+}
+.scale .point input { width: 22px; height: 22px; margin: 0 0 2px; cursor: pointer; }
+
+/* Experimenter setup */
+.setup label { display: block; font-weight: 600; margin: 14px 0 6px; }
+.setup input, .setup select, textarea {
+  font: inherit;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+}
+textarea { min-height: 110px; resize: vertical; }
+code {
+  display: block;
+  background: #f0efe9;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-size: 15px;
+  word-break: break-all;
+}
+.status { margin-top: 16px; padding: 10px 14px; border-radius: 8px; background: #f0efe9; }
+.status.ok { background: #e6f2e7; color: var(--ok); }
+.status.warn { background: #fbf0dd; color: var(--warn); }
+.status.bad { background: #f8e3e1; color: var(--bad); }
+.hint { color: var(--muted); font-size: 15px; }
+
+.countdown { font-size: 56px; font-weight: 300; text-align: center; margin: 24px 0; }
+
+/* Video */
+.stage {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.stage video { width: 100vw; height: 100vh; object-fit: contain; }
+.stage .overlay { position: absolute; }
+.stage .skip {
+  position: absolute;
+  right: 28px;
+  bottom: 28px;
+  background: rgba(255, 255, 255, 0.85);
+  border: none;
+  font-size: 17px;
+  padding: 8px 22px;
+}
+body.watching { cursor: none; }
+
+#savewarn {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: var(--bad);
+  color: #fff;
+  padding: 8px 16px;
+  font-size: 15px;
+  z-index: 10;
+}
