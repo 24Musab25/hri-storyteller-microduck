@@ -88,7 +88,8 @@ class FaceTracker:
         self._mp = mp
         self._landmarker = vision.FaceLandmarker.create_from_options(
             vision.FaceLandmarkerOptions(
-                base_options=BaseOptions(model_asset_path=str(MODEL_PATH)),
+                # Read in Python: MediaPipe cannot open non-ASCII paths on Windows.
+                base_options=BaseOptions(model_asset_buffer=MODEL_PATH.read_bytes()),
                 running_mode=vision.RunningMode.VIDEO,
                 num_faces=1,
                 output_face_blendshapes=True,
