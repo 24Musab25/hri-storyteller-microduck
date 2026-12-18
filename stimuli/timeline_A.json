@@ -1,0 +1,104 @@
+[
+ {
+  "timestamp_sec": 0.0,
+  "narration": "(video basi)",
+  "duck_action": "giris",
+  "quiz_tag": ""
+ },
+ {
+  "timestamp_sec": 16.325,
+  "narration": "derin bir nefes",
+  "duck_action": "yukari_bakma",
+  "quiz_tag": ""
+ },
+ {
+  "timestamp_sec": 22.889,
+  "narration": "iki kurbağanın",
+  "duck_action": "",
+  "quiz_tag": "A_q1"
+ },
+ {
+  "timestamp_sec": 32.756,
+  "narration": "etrafına bakındı",
+  "duck_action": "etrafa_bakma",
+  "quiz_tag": "A_q2"
+ },
+ {
+  "timestamp_sec": 47.617,
+  "narration": "yere baktı",
+  "duck_action": "yere_bakma",
+  "quiz_tag": "A_q3"
+ },
+ {
+  "timestamp_sec": 60.478,
+  "narration": "Merakına yenildi",
+  "duck_action": "bas_sallama",
+  "quiz_tag": ""
+ },
+ {
+  "timestamp_sec": 73.881,
+  "narration": "arkadaşına dönüp eğildi",
+  "duck_action": "selam_arkadas",
+  "quiz_tag": "A_q4"
+ },
+ {
+  "timestamp_sec": 85.014,
+  "narration": "dört kardeşiyle",
+  "duck_action": "",
+  "quiz_tag": "A_q5"
+ },
+ {
+  "timestamp_sec": 94.839,
+  "narration": "yukarı baktı",
+  "duck_action": "yukari_bakma",
+  "quiz_tag": ""
+ },
+ {
+  "timestamp_sec": 109.353,
+  "narration": "eğilip zili",
+  "duck_action": "yerden_alma",
+  "quiz_tag": ""
+ },
+ {
+  "timestamp_sec": 117.944,
+  "narration": "yağmur şarkısına",
+  "duck_action": "",
+  "quiz_tag": "A_q6"
+ },
+ {
+  "timestamp_sec": 125.006,
+  "narration": "başını salladı",
+  "duck_action": "bas_sallama",
+  "quiz_tag": ""
+ },
+ {
+  "timestamp_sec": 134.894,
+  "narration": "oturdu",
+  "duck_action": "yemek",
+  "quiz_tag": "A_q7"
+ },
+ {
+  "timestamp_sec": 148.806,
+  "narration": "üzümlü kek",
+  "duck_action": "",
+  "quiz_tag": "A_q8"
+ },
+ {
+  "timestamp_sec": 155.658,
+  "narration": "yukarı baktı",
+  "duck_action": "yukari_bakma",
+  "quiz_tag": "A_q9"
+ },
+ {
+  "timestamp_sec": 169.672,
+  "narration": "heyecanla kıpırdandı",
+  "duck_action": "heyecan",
+  "quiz_tag": ""
+ },
+ {
+  "timestamp_sec": 176.625,
+  "narration": "pazartesi günü",
+  "duck_action": "",
+  "quiz_tag": "A_q10"
+ }
+]

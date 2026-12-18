@@ -1,0 +1,104 @@
+[
+ {
+  "timestamp_sec": 0.0,
+  "narration": "(video basi)",
+  "duck_action": "giris",
+  "quiz_tag": ""
+ },
+ {
+  "timestamp_sec": 16.603,
+  "narration": "derin bir nefes",
+  "duck_action": "yukari_bakma",
+  "quiz_tag": ""
+ },
+ {
+  "timestamp_sec": 22.903,
+  "narration": "iki balığın",
+  "duck_action": "",
+  "quiz_tag": "B_q1"
+ },
+ {
+  "timestamp_sec": 32.367,
+  "narration": "etrafına bakındı",
+  "duck_action": "etrafa_bakma",
+  "quiz_tag": "B_q2"
+ },
+ {
+  "timestamp_sec": 47.436,
+  "narration": "yere baktı",
+  "duck_action": "yere_bakma",
+  "quiz_tag": "B_q3"
+ },
+ {
+  "timestamp_sec": 60.936,
+  "narration": "Merakına yenildi",
+  "duck_action": "bas_sallama",
+  "quiz_tag": ""
+ },
+ {
+  "timestamp_sec": 74.436,
+  "narration": "arkadaşına dönüp eğildi",
+  "duck_action": "selam_arkadas",
+  "quiz_tag": "B_q4"
+ },
+ {
+  "timestamp_sec": 86.181,
+  "narration": "üç kardeşiyle",
+  "duck_action": "",
+  "quiz_tag": "B_q5"
+ },
+ {
+  "timestamp_sec": 96.381,
+  "narration": "yukarı baktı",
+  "duck_action": "yukari_bakma",
+  "quiz_tag": ""
+ },
+ {
+  "timestamp_sec": 111.186,
+  "narration": "eğilip feneri",
+  "duck_action": "yerden_alma",
+  "quiz_tag": ""
+ },
+ {
+  "timestamp_sec": 120.361,
+  "narration": "ay bilmecesi",
+  "duck_action": "",
+  "quiz_tag": "B_q6"
+ },
+ {
+  "timestamp_sec": 127.422,
+  "narration": "başını salladı",
+  "duck_action": "bas_sallama",
+  "quiz_tag": ""
+ },
+ {
+  "timestamp_sec": 137.492,
+  "narration": "oturdu",
+  "duck_action": "yemek",
+  "quiz_tag": "B_q7"
+ },
+ {
+  "timestamp_sec": 151.389,
+  "narration": "fıstıklı kek",
+  "duck_action": "",
+  "quiz_tag": "B_q8"
+ },
+ {
+  "timestamp_sec": 158.381,
+  "narration": "yukarı baktı",
+  "duck_action": "yukari_bakma",
+  "quiz_tag": "B_q9"
+ },
+ {
+  "timestamp_sec": 171.589,
+  "narration": "heyecanla kıpırdandı",
+  "duck_action": "heyecan",
+  "quiz_tag": ""
+ },
+ {
+  "timestamp_sec": 178.5,
+  "narration": "cuma sabahı",
+  "duck_action": "",
+  "quiz_tag": "B_q10"
+ }
+]
