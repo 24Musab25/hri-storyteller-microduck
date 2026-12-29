@@ -11,4 +11,5 @@ data/
 .vscode/
 
 # Analysis outputs (derived from participant data)
-results/
+results/*
+!results/anon_scores.csv

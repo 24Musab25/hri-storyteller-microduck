@@ -205,6 +205,8 @@ source .venv/bin/activate       # Windows: .venv\Scripts\activate
 | `python -m perception.validate --person NAME` | Checks the screen-facing measure (about 1.5 min). |
 | `python -m analysis.fake_data` | Creates fake data for testing the analysis. |
 | `python -m analysis.attention --data data/fake --timelines data/fake --out results/fake` | Runs the analysis on the fake data. |
+| `python -m analysis.recall_models` | H1 check with story and order (mixed model), from the anonymised table. |
+| `python -m analysis.anon_table` | Rebuilds the anonymised table (needs the private `data/`). |
 | `python -m pytest` | Runs the tests. |
 
 The finished stimuli are already in `simulation/out/`. To render them again you need the
@@ -220,7 +222,12 @@ More detail, in Turkish: [`screen/README.md`](screen/README.md) (study app) and
 
 Participant data (answers, camera numbers, session logs) is **not in this repository**. It stays
 on the university drive. `data/` and `results/` are in `.gitignore`. Only aggregate results are
-published, in the final report and above.
+published, in the final report and above, plus one anonymised score table:
+[`results/anon_scores.csv`](results/anon_scores.csv). It has one row per participant code
+(P01–P24) and story, with the counterbalancing group, recall scores, Godspeed means, the other
+questionnaire scores and the screen-facing measures. It has no demographics, timestamps,
+free-text answers or camera data. P03's attention columns are empty (face visible in less than
+80 % of a video).
 
 ---
 
