@@ -35,29 +35,40 @@ difference is that in the gesture condition the robots move and their beaks move
 
 ## Results
 
-24 participants, within-subjects (each person saw both conditions). Paired tests, two-sided,
-α = 0.05; secondary tests corrected with Holm–Bonferroni. Only aggregate values are shown;
-details are in [`rapor.md`](rapor.md) (section 8, in Turkish).
+24 participants, within-subjects (each person saw both conditions). Comparisons are paired and
+two-sided, α = 0.05: paired t-test when the differences are normal (Shapiro–Wilk), otherwise
+Wilcoxon. H1a and H1b are tested at question level with a logistic mixed model
+(correct ~ condition × question group + story + order + (1|participant) + (1|question)).
+H1 is the single confirmatory test; the six secondary tests are corrected with Holm–Bonferroni.
+Only aggregate values are shown. Values are mean (SD).
 
-| Hypothesis | Static | Gesture | Difference [95% CI] | dz | Holm p |
-|---|---|---|---|---|---|
-| **H1** total recall (12 questions) | 9.67 | 10.46 | +0.79 [−0.03, 1.62] | 0.40 | 0.066 (raw, primary test) |
-| H1a gesture-linked questions (5) | 4.08 | 4.58 | +0.50 [0.02, 0.98] | 0.44 | 0.131 |
-| H1b other questions (5) | 4.04 | 4.17 | +0.13 [−0.44, 0.69] | 0.09 | 0.649 |
-| H2a screen-facing, whole story (n = 23) | 77.7 % | 86.4 % | +8.7 pts [0.8, 16.6] | 0.47 | 0.131 |
-| H2b screen-facing around gestures (n = 23) | 78.0 % | 86.8 % | +8.8 pts [0.8, 16.8] | 0.48 | 0.131 |
-| **H3** animacy (1–5) | 2.38 | 3.03 | +0.65 [0.23, 1.07] | 0.65 | **0.024** |
-| **H3** likeability (1–5) | 3.26 | 3.74 | +0.48 [0.15, 0.82] | 0.62 | **0.031** |
-| Manipulation check: "the robot moved" (1–5) | 2.04 | 3.75 | +1.71 [1.02, 2.40] | 1.05 | < 0.001 (raw) |
+| Measure | Static | Gesture | Difference [95% CI] / OR | dz | p | Holm p |
+|---|---|---|---|---|---|---|
+| **H1** total recall (0–12) | 9.67 (2.08) | 10.46 (1.32) | +0.79 [−0.03, 1.62] | 0.40 | .066 | – |
+| H1a gesture-linked questions (0–5) | 4.08 (1.02) | 4.58 (0.72) | OR 3.20 [1.26, 8.08] | – | .014 | .056 |
+| H1b other questions (0–5) | 4.04 (1.12) | 4.17 (0.82) | OR 1.26 [0.56, 2.86] | – | .581 | .581 |
+| H2a screen-facing, whole story (n = 23) | 77.7 % | 86.4 % | +8.7 pts [0.8, 16.6] | 0.47 | .033 | .098 |
+| H2b screen-facing in gesture windows (n = 23) | 78.0 % | 86.8 % | +8.8 pts [0.8, 16.8] | 0.48 | .033 | .098 |
+| **H3** animacy (1–5) | 2.38 (0.97) | 3.03 (0.76) | +0.65 [0.23, 1.07] | 0.65 | .004 | **.024** |
+| **H3** likeability (1–5) | 3.26 (0.60) | 3.74 (0.70) | +0.48 [0.15, 0.82] | 0.62 | .006 | **.031** |
+| Manipulation check: "how much did the robot move?" (1–5) | 2.04 | 3.75 | +1.71 [1.02, 2.40] | 1.05 | < .001 | – |
+
+H1 uses Wilcoxon, H1a/H1b the logistic mixed model (OR = odds of a correct answer in the gesture
+condition), the others paired t-tests.
 
 **In short:**
 - Every measure moved in the expected direction.
 - After correction, only **animacy** and **likeability** are significant: with gestures, the
   robot was seen as more alive and more likeable.
-- Recall (H1) was higher with gestures, but not significantly (p = 0.066). Possible reasons
-  are a ceiling effect (about 10 of 12 correct), a small sample, and noise in the attention
-  measure.
+- Recall (H1) was higher with gestures, but not significantly (p = .066). Gesture-linked questions
+  had about three times higher odds of a correct answer (OR 3.20), but this is not significant after
+  correction (Holm p = .056). Recall of information told without gestures did **not** drop, so there
+  is no sign that the gestures distracted from the story.
+- Possible reasons for the weak recall effect: a ceiling effect (about 10 of 12 correct), a small
+  sample, and noise in the attention measure.
 - 18 of 24 participants preferred the gesture video, 2 preferred the static one and 4 had no preference.
+- A smile score was computed for every frame, but it showed no significant difference between the
+  conditions (p = .21), so it was not used in the analysis.
 
 ---
 
@@ -209,7 +220,7 @@ More detail, in Turkish: [`screen/README.md`](screen/README.md) (study app) and
 
 Participant data (answers, camera numbers, session logs) is **not in this repository**. It stays
 on the university drive. `data/` and `results/` are in `.gitignore`. Only aggregate results are
-published, in `rapor.md` and above.
+published, in the final report and above.
 
 ---
 
